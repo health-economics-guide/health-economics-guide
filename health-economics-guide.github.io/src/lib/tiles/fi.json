@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Ymmärrä, miten terveydenhuollon raha todella toimii",
+  "text": "Näe, miksi terveys ei ole tavallinen markkina, jotta ymmärrät hinnat, vakuutuksen ja jonot ja voit puhua niistä varmasti.",
+  "link": "Lue johdanto"
+ },
+ {
+  "title": "Arvioi, onko hoito rahan arvoinen",
+  "text": "Opi punnitsemaan kustannuksia saavutettua terveyttä vastaan yksinkertaisilla menetelmillä, joilla hyvin erilaisia vaihtoehtoja voi verrata reilusti.",
+  "link": "Lue taloudellisesta arvioinnista"
+ },
+ {
+  "title": "Tiedä, onko siihen varaa",
+  "text": "Selvitä, mitä uusi lääke tai palvelu tekee budjetillesi seuraavina vuosina, jotta hyviä ideoita ei hyväksytä ja jätetä sitten rahattomiksi.",
+  "link": "Lue budjettivaikutuksesta"
+ },
+ {
+  "title": "Tee reiluja valintoja kaikille",
+  "text": "Mieti selkeästi, kuka hyötyy ja kuka jää ulkopuolelle, jotta päätöksesi auttavat hoitoa eniten tarvitsevia ja kestävät julkisen tarkastelun.",
+  "link": "Lue oikeudenmukaisuudesta"
+ },
+ {
+  "title": "Osta parempaa hoitoa samalla rahalla",
+  "text": "Opi, miten tuloksista maksaminen pelkän toiminnan sijaan parantaa hoitoa ja vähentää hukkaa, ja mihin sopimuksissa kannattaa varoa.",
+  "link": "Lue hankinnasta ja tilaamisesta"
+ },
+ {
+  "title": "Rakenna perusteltu esitys digitaaliselle terveydelle",
+  "text": "Selvitä, kannattaako sovellus, potilastietojärjestelmä tai etäpalvelu todella potilaille ja budjetille, ennen kuin sitoudut.",
+  "link": "Lue digitaalisen terveyden taloustieteestä"
+ }
+]

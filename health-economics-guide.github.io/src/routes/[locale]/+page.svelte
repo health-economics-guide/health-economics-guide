@@ -3,6 +3,7 @@
   import { PARTS, SOURCE_REPO, SKILLS_REPO, ROUTABLE_LOCALE_SLUGS } from '#lib/book.js';
   import { ui } from '#lib/i18n.js';
   import { HERO, ENDONYMS } from '#lib/hero.js';
+  import { tilesFor } from '#lib/tiles.js';
 
   let { data } = $props();
 
@@ -16,6 +17,7 @@
   const preface = $derived(data.toc.find((chapter) => chapter.part === 0));
   const chapterCount = $derived(data.toc.filter((chapter) => chapter.part > 0).length);
   const t = $derived(ui(data.locale));
+  const tiles = $derived(tilesFor(data.locale));
   const hero = $derived(HERO[data.locale] ?? HERO['en-001']);
   const translations = ROUTABLE_LOCALE_SLUGS.filter((code) => code.endsWith('-001') && code in ENDONYMS);
 </script>
@@ -51,6 +53,18 @@
         >{/each}
     </p>
   </header>
+
+  <ul class="page-tiles">
+    {#each tiles as tile, i (i)}
+      <li class="page-tile">
+        <h2>{tile.title}</h2>
+        <p>{tile.text}</p>
+        <p class="page-tile-link">
+          <a href="/{data.locale}/topics/{data.tileSlugs[i]}/">{tile.link}</a>
+        </p>
+      </li>
+    {/each}
+  </ul>
 
   <section class="page-section">
     <SectionHeading
