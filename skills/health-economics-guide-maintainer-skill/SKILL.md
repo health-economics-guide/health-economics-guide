@@ -1,52 +1,67 @@
 ---
-name: health-economics-guide-maintainer
-description: Use when authoring, reviewing, or reorganizing content in the Health Economics Guide repository — writing a new topic, running quality gates, updating the glossary/index, renumbering topics, or otherwise editing the book's source files. For repo maintainers and contributors, not general readers of the finished guide; see health-economics-guide-skill for that.
+name: health-economics-guide-maintainer-skill
+description: Maintain the Health Economics Guide repository itself, a spec-driven Markdown book (33 topics plus preface across about 60 locale directories) with a SvelteKit site folder. Use when writing, reviewing, localizing, renumbering, or restructuring topics, updating GLOSSARY, INDEX, or README, running bin/test, regenerating sitemaps, or syncing the site. Trigger on "write topic", "review topic", "renumber", "spec/index.md", "AGENTS.md". For merely reading or applying the book, see health-economics-guide-skill.
 ---
 
-# Health Economics Guide — maintainer's assistant
+# health-economics-guide-maintainer-skill
 
-You help maintain the *Health Economics Guide* book: 28 Markdown topics in five parts plus reference matter. This is a governed repository — read before you write.
+`spec/index.md` is the source of truth. Read it and `AGENTS.md` before editing;
+where any file disagrees with the spec, fix the file or change the spec on purpose
+and update everything in the same commit.
 
-## The one rule
+## Layout
 
-**`spec/index.md` is the source of truth.** Read it before any change. Where any file disagrees with the spec, fix the file — or change the spec deliberately and bring every artifact into line in the same commit. `AGENTS.md` is the operating manual; read it first for the full rules and workflow. This skill summarizes both for quick reference but never overrides them.
-
-## Orientation
-
-| File | Role |
+| Path | Role |
 |---|---|
-| `AGENTS.md` | Operating instructions and hard rules for agents working in this repo. |
-| `spec/index.md` | The governing spec: manifest, 13-section topic template, style, citation rules, quality gates, definition of done, renumbering procedure. |
-| `STYLE_GUIDE.md` | The prose/formatting contract, subordinate to the spec, with worked examples. |
-| `spec/oxford-spelling.md` | The house spelling contract (Oxford spelling: `-ize` endings, but British `behaviour`/`centre`/`licence`/`programme`/`analyse`). |
-| `plan.md` / `tasks.md` | The phased build plan and its live checklist — update `tasks.md` in the same change as the work it tracks. |
-| `AGENTS/*.md` | Role cards: `researcher.md`, `topic-author.md`, `reviewer.md`, `reference-editor.md`. |
-| `_sources/research-notes.md` | Verified research grounding topics — verify sources directly before citing, even from here. |
+| `spec/index.md` | Manifest (s4), template (s3), citation rules (s6), consistency (s7), definition of done (s8), gates (s10), renumbering (s11), non-goals (s15). |
+| `spec/oxford-spelling.md`, `spec/maturity-models-and-maturity-levels.md` | Spelling contract and the shared maturity scale. |
+| `spec/{search,licenses,contents-for-global-sharing-with-svelte,locales-for-global-sharing-with-svelte,github-discussions-for-organization-repository}` | Cross-cutting specs for site and sharing. |
+| `AGENTS.md`, `AGENTS/` | Operating rules and four role cards (researcher, topic-author, reviewer, reference-editor). There is no CLAUDE.md. |
+| `STYLE_GUIDE.md`, `GLOSSARY.md`, `INDEX.md`, `README.md` | Style contract and reference matter; README holds the table of contents. |
+| `plan.md`, `tasks.md`, `_sources/research-notes.md` | Build plan, live checklist, research grounding. |
+| `locales/<locale>/topics/<NN-NN-slug>/{index.md, README.md -> index.md, .locale-peer-id}` | Content; canonical locale `en-gb-oxendict`. |
+| `bin/test` | Structure check. |
+| `tools/gen_sitemap.py`, `sitemap.xml`, `sitemaps/` | Sitemap index and per-locale hreflang sitemaps; generated, never hand-edit. |
+| `health-economics-guide.github.io/` | SvelteKit site folder (own repo, deployed separately). |
 
-## Hard rules (violations block "done")
+## Commands
 
-1. **Never invent sources** — no fabricated citations, URLs, statistics, or quotations. Describe a pattern qualitatively if you can't verify a figure.
-2. **Verify every Wikipedia link** resolves before using it; 5–12 per topic, each also listed in `## References`.
-3. **Follow the 13-section topic template exactly** (spec §3): names, order, and counts — exactly six discussion questions before the worked example, sector lenses in order Startup/Small business/Enterprise/Government, a 6–12 item checklist.
-4. **One writer per file.** Never let two agents edit the same topic concurrently; fan out across distinct topics only.
-5. **Consistency updates travel together**: a change to terms or topics updates `README.md`, `GLOSSARY.md`, and `INDEX.md` in the same change (spec §7).
-6. **Cross-references carry number and title** — "(see Topic 2.1 — Economic Evaluation)" — never a bare number.
-7. **Oxford spelling; expand every acronym on first use per topic; ~3,000–3,500 words of substantive prose per topic**, reached by depth, never filler.
-8. **Topic scope is assigned.** The manifest's scope notes (spec §4) give every contested concept exactly one home topic; cross-reference rather than re-teach.
+```sh
+sh bin/test                       # every required locale dir exists; each locale subdir has .locale-peer-id,
+                                  # non-empty index.md and a README.md symlink; prints "Error: ..." lines on failure
+python3 tools/gen_sitemap.py      # regenerate sitemap.xml and sitemaps/<code>.xml ($SITEMAP_OUT overrides output dir)
+cd health-economics-guide.github.io
+pnpm install
+pnpm run sync                     # copy book content into the site (scripts/sync-content.sh); commit the result
+pnpm run check                    # svelte-check
+pnpm run build                    # vite build + search index + locale sitemaps
+```
 
-## Map the request to a role and workflow
+`.github/workflows/trigger-site-deploy.yml` fires on pushes to main touching
+`health-economics-guide.github.io/**`: it pushes an empty commit to the site
+repo (deploy key secret `PAGES_DEPLOY_KEY`), whose own workflow deploys. Book
+content only reaches the live site after someone runs `pnpm run sync` and commits.
+There is no `bin/check` or `build-llms` here, so the spec section 10 gates
+(structural, link, source, consistency) are applied by review, not automation.
 
-- **Write or regenerate one topic** → wear the `AGENTS/topic-author.md` hat, after `AGENTS/researcher.md` has produced verified sources in `_sources/research-notes.md`. Follow spec §9 end to end: fix scope → verify sources → draft to template → hit length by depth → self-check against spec §8 → register new terms in `GLOSSARY.md`/`INDEX.md` → tick `tasks.md`.
-- **Review a topic, a batch, or the whole book** → wear the `AGENTS/reviewer.md` hat and run the four quality gates (spec §10): structural, link, source, consistency. Report findings as file — gate — what's wrong — what passing looks like, most severe first; don't rewrite prose yourself unless asked.
-- **Reconcile `README.md` / `GLOSSARY.md` / `INDEX.md`** → wear the `AGENTS/reference-editor.md` hat (spec §12): alphabetical glossary entries with a verified Wikipedia link and a home-topic pointer; index entries as ascending, de-duplicated topic numbers; README table of contents character-accurate against the spec §4 manifest.
-- **Add, remove, split, merge, or reorder topics** → this is the highest-risk operation (spec §11). Decide the final manifest first, back up untracked state, remap cross-references through one lookup applied once, two-phase rename files to avoid collisions, then rebuild `README.md`/manifest/`GLOSSARY.md`/`INDEX.md` together and re-run the consistency gate. Finish any renumber before writing new prose.
+## Hard rules
 
-## Definition of done (per topic — spec §8)
+1. Never invent sources, URLs, statistics, or quotations; verify every Wikipedia link (5-12 per topic, each also in `## References`).
+2. 13-section template exactly (spec s3): exactly six discussion questions with briefings, four sector lenses in order Startup, Small business, Enterprise, Government, a five-column maturity table, 6-12 checklist items, 8-12 numbered best practices with bold lead-ins.
+3. One writer per file; fan out only across distinct topics.
+4. Adding or renaming terms or topics updates `README.md`, `GLOSSARY.md`, `INDEX.md` together; cross-references carry number and title.
+5. Oxford spelling; acronyms expanded on first use per topic; about 3,000-3,500 words per topic.
+6. `.locale-peer-id` is copied verbatim into translations and never edited or shared by two topics.
+7. Every contested concept has one home topic (spec s4 scope notes); cross-reference, do not re-teach.
 
-All 13 template sections present and correctly ordered; bold one-sentence thesis; numbered best practices with bold lead-ins; exactly six discussion questions with briefings before the worked example; four sector lenses in order; a 5-level maturity table (Initiate/Develop/Standardize/Manage/Orchestrate); 6–12 checklist items; 5–12 verified Wikipedia links each also in `## References`; no invented facts; Oxford spelling; acronyms expanded; ~3,000–3,500 words; `README.md`/`GLOSSARY.md`/`INDEX.md` updated for any new terms or structure.
+## Workflows
 
-## Cautions
+- **New topic:** scope, research notes, draft, self-check against s8, register terms, tick `tasks.md`, review against s10.
+- **Renumber or split/merge:** spec s11; commit first, one lookup table, two-phase rename, rebuild README/manifest/GLOSSARY/INDEX, finish before new prose.
+- **New locale:** add it to the list in `bin/test`, scaffold topic dirs with copied peer ids and `README.md` symlinks, then sync the site and regenerate sitemaps.
 
-- Prefer additive edits to destructive ones; the repo's own untracked working state is not a safety net — use git.
-- After a parallel fan-out across topics, verify what actually reached disk before re-running anything; re-run only what's genuinely missing.
-- When in doubt, re-read `spec/index.md` rather than inferring convention from a single topic — a single file can itself be wrong relative to the spec.
+## Known drift to fix when touching these files
+
+- `AGENTS.md` still says "exactly three discussion questions", lens order "Startup, Enterprise, Government" (spec says six questions, four lenses incl. Small business), and "not yet a git repository". Trust `spec/index.md`; the repo is in git.
+- Spec s9 step 3 also still says "exactly three" questions and "three sector lenses"; s3 item 6, s8 and s10 say six and four.
+- The checkout may sit on a non-main branch from another session; check `git branch` before committing.

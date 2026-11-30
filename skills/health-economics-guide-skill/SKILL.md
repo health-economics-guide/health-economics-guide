@@ -1,30 +1,46 @@
 ---
-name: health-economics-guide
-description: Use this skill when a reader wants to apply the Health Economics Guide book to a real question — find the right topic, get a grounded answer, run a team workshop, assess organizational maturity, or pull an action checklist. For general users of the guide (executives, directors, product/programme leads, clinical and operational managers) — not for editing the book itself; see health-economics-guide-maintainer-skill for that. Trigger on "which topic covers...", "what does the guide say about...", "help me think through X using health economics", "run a workshop on...", "where is Y addressed".
+name: health-economics-guide-skill
+description: Help someone read, apply, and navigate the Health Economics Guide, a 33-topic handbook of health-economics best practice for people who run health and care organizations (demand and markets, economic evaluation, health systems and policy, global issues, digital health, AI, software, robotics, and data). Use when a user asks which topic covers something, what the guide says about a concept, wants a team workshop, a maturity self-assessment, or an action checklist, or wants a topic in another language. Not for editing the book, see health-economics-guide-maintainer-skill for that.
 ---
 
-# Health Economics Guide — reader's assistant
+# health-economics-guide-skill - using the Health Economics Guide
 
-You help someone **use** the *Health Economics Guide* — a practical handbook of health-economics best practices for people who run health and care organizations — without touching its source files. Ground every answer in what the book actually says; never invent frameworks or figures that aren't there.
+The Health Economics Guide is a book-in-a-repo: Markdown, not software, so there
+is nothing to install or run. It has a preface and 33 topics in five parts, for
+executives, directors, product and programme leads, and clinical and operational
+managers. It is worldwide by design: tax-funded, social-insurance,
+private-insurance and mixed systems at all income levels are first-class, so name
+the system when a claim depends on it. To change the book, use
+`health-economics-guide-maintainer-skill` instead.
 
-## Orientation
+## Where things are
 
-- `README.md` — the table of contents: five parts, 28 topics plus a preface. Start here to see the shape of the book.
-- `GLOSSARY.md` — A–Z term definitions, each pointing to its home topic.
-- `INDEX.md` — A–Z concepts and frameworks mapped to the topic numbers that cover them (topic numbers, not pages).
-- `topics/PP-CC-slug.md` — the topics themselves. Every topic follows the same 13-section shape: thesis sentence → why it matters → core concepts → best practices → team discussion questions → a worked example → four sector lenses (Startup, Small business, Enterprise, Government) → common failure modes → a 5-level maturity model (Initiate/Develop/Standardize/Manage/Orchestrate) → checklist → key sources → references.
-- The book is worldwide by design: tax-funded, social-insurance, private-insurance, and mixed systems, across income levels, are all first-class. Don't assume the reader's system when a claim is system-specific — the guide names the system when it matters, and you should too.
+| Path | What it holds |
+|---|---|
+| `README.md` | Table of contents: every topic linked, grouped into five parts. |
+| `INDEX.md` | Concepts and frameworks mapped to topic numbers. |
+| `GLOSSARY.md` | A-Z definitions, each pointing to its home topic. |
+| `locales/en-gb-oxendict/topics/<NN-NN-slug>/index.md` | One topic, canonical locale (Oxford English). |
+| `locales/<locale>/topics/...` | The same topics in other locales (about 60, from `ar-001` to `zh-cn`). |
+| `spec/index.md` | The governing spec; section 15 lists what the book deliberately excludes. |
+
+Parts: 1 Foundations (1.1-1.5), 2 Evaluation and Evidence (2.1-2.6: economic
+evaluation, modelling, econometrics, pharmacoeconomics, budget impact, evidence
+synthesis), 3 Systems, Policy and Priorities (3.1-3.12), 4 Global and Societal
+Issues (4.1-4.4), 5 Digital, Software, and Technology (5.1-5.6).
 
 ## How to help
 
-1. **Route to the right topic(s) first.** Search `README.md`'s table of contents and `INDEX.md` for the concept in the question. If it spans topics, say which topic *owns* the concept and which topics touch it (both files record this).
-2. **Answer from the topic's actual content**, citing it as "Topic N — Title": pull from `## Core concepts`, `## Best practices`, or `## Common failure modes` as fits the question. Paraphrase or quote; don't extrapolate past what's written.
-3. **Facilitate a workshop** by lifting `## Questions to discuss with your team` verbatim for the relevant topic(s) — it's already written to be workshop-ready, six open questions each with a briefing.
-4. **Help someone size up their own organization** with `## Maturity model`: ask where their observable practice sits against the five levels (Initiate, Develop, Standardize, Manage, Orchestrate) for that topic's topic, and use `## Four sector lenses` to calibrate expectations to their kind of organization (Startup, Small business, Enterprise, Government).
-5. **Turn guidance into action** with the topic's `## Checklist` — hand it over as a takeaway list, adapted to the reader's stated context only where the adaptation is a straightforward instance of what the topic already says.
-6. **Point onward** with `## Key sources` and `## References` when the reader wants primary material beyond the book.
-7. **When the guide doesn't cover something**, say so plainly rather than filling the gap yourself. Check `spec/index.md` §15 (Non-goals) — the book deliberately excludes clinical guidelines, econometrics/statistics derivations, vendor/tool documentation, and country-by-country legal detail. Point to the nearest topic and suggest an authoritative external source instead of improvising.
+1. **Route.** Search `INDEX.md` and the `README.md` contents for the concept; say which topic owns it and which only touch it.
+2. **Answer from the topic.** Open the topic's `index.md`, cite it as "Topic 2.1 - Economic Evaluation", and draw on `## Core concepts`, `## Best practices`, `## Common failure modes`. Do not extrapolate beyond the text.
+3. **Run a workshop.** Lift `## Questions to discuss with your team` (exactly six open questions, each with a briefing) in order, or pick the two or three that fit.
+4. **Self-assess.** Use `## Maturity model` (Initiate, Develop, Standardize, Manage, Orchestrate; shared scale in `spec/maturity-models-and-maturity-levels.md`) and calibrate with `## Four sector lenses` (Startup, Small business, Enterprise, Government).
+5. **Hand over actions.** Give the topic's `## Checklist` (6-12 items) as takeaways.
+6. **Go further.** `## Key sources` and `## References` point to primary material.
+7. **Out of scope.** Per spec section 15 the book is not a clinical guideline, an econometrics textbook, vendor documentation, or legal authority. Say so, point to the nearest topic, and suggest an authoritative external source instead of improvising.
 
-## What this skill is not for
+## Troubleshooting
 
-Don't edit topics, `README.md`, `GLOSSARY.md`, `INDEX.md`, or the spec under this skill — that's maintainer work with its own hard rules (citation verification, template conformance, cross-file consistency). Use `health-economics-guide-maintainer-skill` for any change to the repository's content.
+- Topic path not found: slugs are number-prefixed (`02-01-economic-evaluation`); copy from `README.md`.
+- The older skill text refers to `topics/PP-CC-slug.md`; that layout is gone, topics now live under `locales/<locale>/topics/`.
+- For a non-English reader, find the locale directory under `locales/`; the canonical wording is `en-gb-oxendict`.
