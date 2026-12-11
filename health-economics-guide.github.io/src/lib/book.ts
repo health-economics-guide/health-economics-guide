@@ -111,7 +111,8 @@ export const LOCALES: Locale[] = [
   { slug: 'zh-th', label: localeLabel('zh-th') },
   { slug: 'hi-np', label: localeLabel('hi-np') },
   { slug: 'cy-ar', label: localeLabel('cy-ar') },
-  { slug: 'de-at', label: localeLabel('de-at') }
+  { slug: 'de-at', label: localeLabel('de-at') },
+  { slug: 'da-dk', label: localeLabel('da-dk') }
 ];
 
 /** Locale slugs only, for validating a route param against the known set. */
@@ -127,7 +128,7 @@ export const LOCALE_SLUGS: string[] = LOCALES.map((locale) => locale.slug);
  * three times over.
  */
 export const LANGUAGES: Locale[] = LOCALES.filter(
-  (locale) => !['en-gb', 'en-gb-oxendict', 'en-us', 'de-de'].includes(locale.slug)
+  (locale) => !['en-gb', 'en-gb-oxendict', 'en-us', 'de-de', 'da-dk'].includes(locale.slug)
 ).map((locale) => ({ ...locale, label: languageName(locale.slug) }));
 
 /**

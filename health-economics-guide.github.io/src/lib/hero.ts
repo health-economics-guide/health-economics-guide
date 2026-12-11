@@ -420,6 +420,13 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "浏览全部 {n} 个主题",
   "translations": "翻译： "
  },
+ "da-dk": {
+  "tagline": "En praktisk håndbog med bedste praksis for sundhedsøkonomi.",
+  "intro": "Denne guide er til de mennesker, der leder sundheds- og plejeorganisationer: administrerende direktører og øverste ledere, direktører for digitalisering og transformation, produkt- og programledere, kliniske og plejefaglige professionelle samt driftsledere. Dens præmis: i sundhed leverer økonomi rammerne for strategi, ressourcetildeling, lighed og offentlig tillid, ikke blot effektivitet.",
+  "start": "Start med forordet",
+  "browse": "Gennemse alle {n} emner",
+  "translations": "Oversættelser: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -482,5 +489,6 @@ export const ENDONYMS: Record<string, string> = {
  "zh-th": "简体中文 (泰国)",
  "hi-np": "हिन्दी (नेपाल)",
  "cy-ar": "Cymraeg (Ariannin)",
- "de-at": "Deutsch (Österreich)"
+ "de-at": "Deutsch (Österreich)",
+ "da-dk": "Dansk (Danmark)"
 };

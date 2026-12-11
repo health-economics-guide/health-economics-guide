@@ -9,6 +9,7 @@
 - [Cymraeg](cy-001/)
 - [cy-gb](cy-gb/)
 - [Dansk](da-001/)
+- [Dansk - Danmark](da-dk/)
 - [Deutsch](de-001/)
 - [Deutsch - Deutschland](de-de/)
 - [English](en-001/)

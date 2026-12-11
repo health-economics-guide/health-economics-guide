@@ -75,7 +75,8 @@ export const LOCALE_LABELS: Record<string, string> = {
   'zh-th': '中文 - 泰国',
   'hi-np': 'हिन्दी - नेपाल',
   'cy-ar': 'Cymraeg - Ariannin',
-  'de-at': 'Deutsch - Österreich'
+  'de-at': 'Deutsch - Österreich',
+  'da-dk': 'Dansk - Danmark'
 };
 
 /**
