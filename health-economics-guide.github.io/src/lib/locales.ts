@@ -87,7 +87,9 @@ export const LOCALE_LABELS: Record<string, string> = {
   'cs-cz': 'Čeština - Česko',
   'el-001': 'Ελληνικά',
   'el-gr': 'Ελληνικά - Ελλάδα',
-  'el-cy': 'Ελληνικά - Κύπρος'
+  'el-cy': 'Ελληνικά - Κύπρος',
+  'et-ee': 'Eesti - Eesti',
+  'et-001': 'Eesti'
 };
 
 /**

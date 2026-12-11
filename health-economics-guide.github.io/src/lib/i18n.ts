@@ -937,6 +937,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Αλλάξτε γλώσσα από την επάνω γραμμή.',
     contentsLead: 'Κάθε θέμα στέκει αυτόνομα. Διαβάστε τα με τη σειρά ως μάθημα οικονομικών της υγείας ή πηγαίνετε κατευθείαν στο θέμα που ταιριάζει με την απόφαση που έχετε μπροστά σας.',
     contentsDescription: 'Τα πλήρη περιεχόμενα του Οδηγού οικονομικών της υγείας.'
+  },
+  'et-ee': {
+    siteName: 'Terviseökonoomika juhend',
+    skipToContent: 'Liigu põhisisu juurde',
+    home: 'Avaleht',
+    contents: 'Sisukord',
+    glossary: 'Sõnastik',
+    index: 'Register',
+    source: 'Lähtekood',
+    ledBy: 'Juht:',
+    part: 'Osa',
+    chapter: 'Teema',
+    previous: 'Eelmine',
+    next: 'Järgmine',
+    frontMatter: 'Sissejuhatav osa',
+    reference: 'Teatmeosa',
+    onThisPage: 'Sellel lehel',
+    pickerTheme: 'Kujundus',
+    pickerLocale: 'Keel',
+    pickerLink: 'Link',
+    pickerTextSize: 'Teksti suurus',
+    pickerShare: 'Jaga',
+    pickerSearch: 'Otsi sellelt saidilt',
+    pickerSearchInput: 'Otsingusõna',
+    pickerSearchSubmit: 'Otsi',
+    copyLabel: 'Kopeeri link',
+    copiedLabel: 'Kopeeritud!',
+    copyFailedLabel: 'Kopeerimine ebaõnnestus — kopeerige aadress aadressiribalt',
+    readingIn: 'Loete keeles',
+    switchLanguageHint: 'Keelt saate vahetada ülemisel ribal.',
+    contentsLead: 'Iga teema on iseseisev. Lugege neid järjest terviseökonoomika kursusena või minge otse teema juurde, mis vastab teie ees seisvale otsusele.',
+    contentsDescription: 'Terviseökonoomika juhendi täielik sisukord.'
   }
 };
 
@@ -974,6 +1006,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['et-001'] = OVERRIDES['et-ee'];
 OVERRIDES['el-cy'] = OVERRIDES['el-001'];
 OVERRIDES['el-gr'] = OVERRIDES['el-001'];
 OVERRIDES['cs-cz'] = OVERRIDES['cs-001'];
@@ -1187,6 +1220,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Συστήματα, πολιτική και προτεραιότητες',
     4: 'Παγκόσμια και κοινωνικά ζητήματα',
     5: 'Ψηφιακά, λογισμικό και τεχνολογία'
+  },
+  'et-ee': {
+    1: 'Alused',
+    2: 'Hindamine ja tõendid',
+    3: 'Süsteemid, poliitika ja prioriteedid',
+    4: 'Globaalsed ja ühiskondlikud küsimused',
+    5: 'Digi, tarkvara ja tehnoloogia'
   }
 };
 
@@ -1223,6 +1263,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['et-001'] = PART_TITLE_OVERRIDES['et-ee'];
 PART_TITLE_OVERRIDES['el-cy'] = PART_TITLE_OVERRIDES['el-001'];
 PART_TITLE_OVERRIDES['el-gr'] = PART_TITLE_OVERRIDES['el-001'];
 PART_TITLE_OVERRIDES['cs-cz'] = PART_TITLE_OVERRIDES['cs-001'];
@@ -1440,6 +1481,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'πώς οι κοινωνίες οργανώνουν, χρηματοδοτούν και μοιράζουν την υγειονομική περίθαλψη',
     4: 'η υγεία πέρα από ένα σύστημα: συμπεριφορά, παγκόσμιο εμπόριο και χρηματοδότηση, ο πλανήτης και ο δημόσιος διάλογος',
     5: 'τα οικονομικά της τεχνολογίας υγείας: καινοτομία, ψηφιακή φροντίδα, τεχνητή νοημοσύνη, λογισμικό, ρομποτική και δεδομένα'
+  },
+  'et-ee': {
+    1: 'miks tervis on majanduslikult teistsugune ja mudelid, mis seda selgitavad',
+    2: 'analüütiku tööriistad: tulemuste väärtustamine, mudelite ehitamine, väidete kontrollimine',
+    3: 'kuidas ühiskonnad tervishoidu korraldavad, rahastavad ja jaotavad',
+    4: 'tervis väljaspool üht süsteemi: käitumine, ülemaailmne kaubandus ja rahastamine, planeet ja avalik arutelu',
+    5: 'tervisetehnoloogia ökonoomika: innovatsioon, digihooldus, tehisintellekt, tarkvara, robootika ja andmed'
   }
 };
 
@@ -1476,6 +1524,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['et-001'] = PART_TAGLINE_OVERRIDES['et-ee'];
 PART_TAGLINE_OVERRIDES['el-cy'] = PART_TAGLINE_OVERRIDES['el-001'];
 PART_TAGLINE_OVERRIDES['el-gr'] = PART_TAGLINE_OVERRIDES['el-001'];
 PART_TAGLINE_OVERRIDES['cs-cz'] = PART_TAGLINE_OVERRIDES['cs-001'];

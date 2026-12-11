@@ -504,6 +504,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Περιηγηθείτε σε όλα τα {n} θέματα",
   "translations": "Μεταφράσεις: "
  },
+ "et-ee": {
+  "tagline": "Praktiline käsiraamat terviseökonoomika parimatest tavadest.",
+  "intro": "See juhend on mõeldud inimestele, kes juhivad tervise- ja hooldusorganisatsioone: tegevjuhtidele ja tippjuhtidele, digi- ja muutusjuhtidele, toote- ja programmijuhtidele, kliinilistele ja hooldusspetsialistidele ning tegevusjuhtidele. Selle lähtekoht: tervises annab ökonoomika raamid strateegiale, ressursside jaotamisele, võrdsusele ja avalikule usaldusele, mitte ainult tõhususele.",
+  "start": "Alustage eessõnast",
+  "browse": "Sirvige kõiki {n} teemat",
+  "translations": "Tõlked: "
+ },
+ "et-001": {
+  "tagline": "Praktiline käsiraamat terviseökonoomika parimatest tavadest.",
+  "intro": "See juhend on mõeldud inimestele, kes juhivad tervise- ja hooldusorganisatsioone: tegevjuhtidele ja tippjuhtidele, digi- ja muutusjuhtidele, toote- ja programmijuhtidele, kliinilistele ja hooldusspetsialistidele ning tegevusjuhtidele. Selle lähtekoht: tervises annab ökonoomika raamid strateegiale, ressursside jaotamisele, võrdsusele ja avalikule usaldusele, mitte ainult tõhususele.",
+  "start": "Alustage eessõnast",
+  "browse": "Sirvige kõiki {n} teemat",
+  "translations": "Tõlked: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -578,5 +592,7 @@ export const ENDONYMS: Record<string, string> = {
  "cs-cz": "Čeština (Česko)",
  "el-001": "Ελληνικά",
  "el-gr": "Ελληνικά (Ελλάδα)",
- "el-cy": "Ελληνικά (Κύπρος)"
+ "el-cy": "Ελληνικά (Κύπρος)",
+ "et-ee": "Eesti (Eesti)",
+ "et-001": "Eesti"
 };

@@ -75,6 +75,8 @@ test_locales() {
         el-001 \
         el-gr \
         el-cy \
+        et-ee \
+        et-001 \
         vi-001
     do
         echo "$x"

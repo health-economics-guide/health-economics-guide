@@ -29,6 +29,8 @@
 - [Español](es-001/)
 - [es-es](es-es/)
 - [es-mx](es-mx/)
+- [Eesti](et-001/)
+- [Eesti - Eesti](et-ee/)
 - [Français](fr-001/)
 - [Français - Belgique](fr-be/)
 - [fr-ca](fr-ca/)
