@@ -9,7 +9,10 @@
     GrailLayoutCenterMain,
     GrailLayoutBottomFooter
   } from '@lilydesignsystem/svelte-headless';
-  import PickerBar from '@lilydesignsystem/svelte-picker-bar';
+  import PickerBar, { DEFAULT_THEMES } from '@lilydesignsystem/svelte-picker-bar';
+  // The picker menus' option lists are left empty while prerendering: written
+  // into every page they bloat the build past GitHub Pages' 1 GB limit.
+  import { browser } from '$app/env';
   import { SOURCE_REPO, LOCALES, LOCALE_SLUGS, DEFAULT_LOCALE } from '#lib/book.js';
   import { ui } from '#lib/i18n.js';
   import { canonicalLocale, resolveLocale } from '#lib/locales.js';
@@ -230,13 +233,14 @@
       }}
       links={projectLinks}
       themesUrl="/assets/themes/"
+      themes={browser ? DEFAULT_THEMES : []}
       themeProps={{
         themeLabels: THEME_LABELS,
         defaultValue: 'light',
         detectFromSystem: true,
         storageKey: 'health-economics-guide-theme'
       }}
-      locales={LOCALE_SLUGS}
+      locales={browser ? LOCALE_SLUGS : []}
       localeProps={{
         value: currentLocale ? canonicalLocale(currentLocale) : currentLocale,
         defaultValue: DEFAULT_LOCALE,
