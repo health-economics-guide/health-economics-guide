@@ -1065,6 +1065,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Athraigh an teanga ón mbarra uachtair.',
     contentsLead: 'Tá gach topaic neamhspleách. Léigh i ndiaidh a chéile iad mar chúrsa san eacnamaíocht sláinte, nó téigh díreach chuig an topaic a oireann don chinneadh atá romhat.',
     contentsDescription: 'Clár ábhair iomlán na Treorach Eacnamaíochta Sláinte.'
+  },
+  'gu-001': {
+    siteName: 'આરોગ્ય અર્થશાસ્ત્ર માર્ગદર્શિકા',
+    skipToContent: 'મુખ્ય સામગ્રી પર જાઓ',
+    home: 'હોમ',
+    contents: 'અનુક્રમણિકા',
+    glossary: 'શબ્દાવલિ',
+    index: 'સૂચિ',
+    source: 'સ્રોત',
+    ledBy: 'નેતૃત્વ:',
+    part: 'ભાગ',
+    chapter: 'વિષય',
+    previous: 'પાછલું',
+    next: 'આગળ',
+    frontMatter: 'પ્રારંભિક સામગ્રી',
+    reference: 'સંદર્ભ',
+    onThisPage: 'આ પૃષ્ઠ પર',
+    pickerTheme: 'થીમ',
+    pickerLocale: 'ભાષા',
+    pickerLink: 'લિંક',
+    pickerTextSize: 'અક્ષરનું કદ',
+    pickerShare: 'શેર કરો',
+    pickerSearch: 'આ સાઇટમાં શોધો',
+    pickerSearchInput: 'શોધ શબ્દ',
+    pickerSearchSubmit: 'શોધો',
+    copyLabel: 'લિંક કૉપિ કરો',
+    copiedLabel: 'કૉપિ થયું!',
+    copyFailedLabel: 'કૉપિ નિષ્ફળ — સરનામું બ્રાઉઝરના સરનામા બારમાંથી કૉપિ કરો',
+    readingIn: 'વાંચન ભાષા:',
+    switchLanguageHint: 'ઉપરના બારમાંથી ભાષા બદલો.',
+    contentsLead: 'દરેક વિષય સ્વતંત્ર છે. તેમને આરોગ્ય અર્થશાસ્ત્રના અભ્યાસક્રમ તરીકે ક્રમમાં વાંચો, અથવા સીધા તમારા નિર્ણયને અનુરૂપ વિષય પર જાઓ.',
+    contentsDescription: 'આરોગ્ય અર્થશાસ્ત્ર માર્ગદર્શિકાની સંપૂર્ણ અનુક્રમણિકા.'
   }
 };
 
@@ -1102,6 +1134,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['gu-in'] = OVERRIDES['gu-001'];
 OVERRIDES['ga-ie'] = OVERRIDES['ga-001'];
 OVERRIDES['fi-fi'] = OVERRIDES['fi-001'];
 OVERRIDES['fa-ir'] = OVERRIDES['fa-001'];
@@ -1347,6 +1380,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Córais, Beartas agus Tosaíochtaí',
     4: 'Saincheisteanna Domhanda agus Sochaíocha',
     5: 'Digiteach, Bogearraí, agus Teicneolaíocht'
+  },
+  'gu-001': {
+    1: 'પાયા',
+    2: 'મૂલ્યાંકન અને પુરાવા',
+    3: 'પ્રણાલીઓ, નીતિ અને અગ્રતાઓ',
+    4: 'વૈશ્વિક અને સામાજિક મુદ્દાઓ',
+    5: 'ડિજિટલ, સૉફ્ટવેર અને ટેકનોલોજી'
   }
 };
 
@@ -1383,6 +1423,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['gu-in'] = PART_TITLE_OVERRIDES['gu-001'];
 PART_TITLE_OVERRIDES['ga-ie'] = PART_TITLE_OVERRIDES['ga-001'];
 PART_TITLE_OVERRIDES['fi-fi'] = PART_TITLE_OVERRIDES['fi-001'];
 PART_TITLE_OVERRIDES['fa-ir'] = PART_TITLE_OVERRIDES['fa-001'];
@@ -1632,6 +1673,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'an chaoi a n-eagraíonn, a mhaoiníonn, agus a roinneann sochaithe cúram sláinte',
     4: 'sláinte thar aon chóras amháin: iompar, trádáil agus maoiniú domhanda, an pláinéad, agus an comhrá poiblí',
     5: 'eacnamaíocht na teicneolaíochta sláinte: nuálaíocht, cúram digiteach, intleacht shaorga, bogearraí, róbataic, agus sonraí'
+  },
+  'gu-001': {
+    1: 'આરોગ્ય આર્થિક રીતે શા માટે અલગ છે, અને તેને સમજાવતાં મૉડલ',
+    2: 'વિશ્લેષકની ટૂલકિટ: પરિણામોનું મૂલ્યાંકન, મૉડલ બનાવવાં, દાવાઓની કસોટી',
+    3: 'સમાજો આરોગ્યસંભાળ કેવી રીતે ગોઠવે, ભંડોળ આપે અને વહેંચે છે',
+    4: 'એક પ્રણાલીથી આગળ આરોગ્ય: વર્તણૂક, વૈશ્વિક વેપાર અને ભંડોળ, ગ્રહ, અને જાહેર સંવાદ',
+    5: 'આરોગ્ય ટેકનોલોજીનું અર્થશાસ્ત્ર: નવીનતા, ડિજિટલ સંભાળ, કૃત્રિમ બુદ્ધિ, સૉફ્ટવેર, રોબોટિક્સ અને ડેટા'
   }
 };
 
@@ -1668,6 +1716,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['gu-in'] = PART_TAGLINE_OVERRIDES['gu-001'];
 PART_TAGLINE_OVERRIDES['ga-ie'] = PART_TAGLINE_OVERRIDES['ga-001'];
 PART_TAGLINE_OVERRIDES['fi-fi'] = PART_TAGLINE_OVERRIDES['fi-001'];
 PART_TAGLINE_OVERRIDES['fa-ir'] = PART_TAGLINE_OVERRIDES['fa-001'];

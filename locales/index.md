@@ -41,6 +41,8 @@
 - [fr-fr](fr-fr/)
 - [Gaeilge](ga-001/)
 - [Gaeilge - Éire](ga-ie/)
+- [ગુજરાતી](gu-001/)
+- [ગુજરાતી - ભારત](gu-in/)
 - [हिन्दी](hi-001/)
 - [hi-in](hi-in/)
 - [Bahasa Indonesia](id-001/)

@@ -101,6 +101,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | fa-001, fa-ir | موضوعات (موضوع) |
   | fi-001, fi-fi | aiheet (Aihe) |
   | ga-001, ga-ie | topaicí (Topaic) |
+  | gu-001, gu-in | વિષયો (વિષય) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the

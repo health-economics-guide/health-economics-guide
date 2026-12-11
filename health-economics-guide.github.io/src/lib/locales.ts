@@ -95,7 +95,9 @@ export const LOCALE_LABELS: Record<string, string> = {
   'fi-001': 'Suomi',
   'fi-fi': 'Suomi - Suomi',
   'ga-001': 'Gaeilge',
-  'ga-ie': 'Gaeilge - Éire'
+  'ga-ie': 'Gaeilge - Éire',
+  'gu-001': 'ગુજરાતી',
+  'gu-in': 'ગુજરાતી - ભારત'
 };
 
 /**
