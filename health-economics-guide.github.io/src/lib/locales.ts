@@ -76,7 +76,8 @@ export const LOCALE_LABELS: Record<string, string> = {
   'hi-np': 'हिन्दी - नेपाल',
   'cy-ar': 'Cymraeg - Ariannin',
   'de-at': 'Deutsch - Österreich',
-  'da-dk': 'Dansk - Danmark'
+  'da-dk': 'Dansk - Danmark',
+  'fr-be': 'Français - Belgique'
 };
 
 /**

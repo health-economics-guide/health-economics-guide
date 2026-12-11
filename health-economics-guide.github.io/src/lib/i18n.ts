@@ -846,6 +846,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['fr-be'] = OVERRIDES['fr-001'];
 OVERRIDES['da-dk'] = OVERRIDES['da-001'];
 
 export function ui(locale: string): Ui {
@@ -1060,6 +1061,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['fr-be'] = PART_TITLE_OVERRIDES['fr-001'];
 PART_TITLE_OVERRIDES['da-dk'] = PART_TITLE_OVERRIDES['da-001'];
 
 /** This locale's title for part `number`, falling back to the canonical English one. */
@@ -1278,6 +1280,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['fr-be'] = PART_TAGLINE_OVERRIDES['fr-001'];
 PART_TAGLINE_OVERRIDES['da-dk'] = PART_TAGLINE_OVERRIDES['da-001'];
 
 /** This locale's tagline for part `number`, falling back to the canonical English one. */

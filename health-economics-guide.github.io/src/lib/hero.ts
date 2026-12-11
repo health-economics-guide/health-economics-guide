@@ -427,6 +427,13 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Gennemse alle {n} emner",
   "translations": "Oversættelser: "
  },
+ "fr-be": {
+  "tagline": "Un manuel pratique de bonnes pratiques en économie de la santé.",
+  "intro": "Ce guide s'adresse à celles et ceux qui dirigent des organisations de santé et de soins : directeurs généraux et cadres dirigeants, responsables du numérique et de la transformation, responsables de produit et de programme, professionnels cliniques et soignants, et responsables opérationnels. Sa prémisse : en santé, l'économie fournit les cadres de la stratégie, des ressources, de l'équité et de la confiance du public, et pas seulement de l'efficience.",
+  "start": "Commencer par la préface",
+  "browse": "Parcourir les {n} sujets",
+  "translations": "Traductions: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -490,5 +497,6 @@ export const ENDONYMS: Record<string, string> = {
  "hi-np": "हिन्दी (नेपाल)",
  "cy-ar": "Cymraeg (Ariannin)",
  "de-at": "Deutsch (Österreich)",
- "da-dk": "Dansk (Danmark)"
+ "da-dk": "Dansk (Danmark)",
+ "fr-be": "Français (Belgique)"
 };

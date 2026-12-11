@@ -21,6 +21,7 @@
 - [es-es](es-es/)
 - [es-mx](es-mx/)
 - [Français](fr-001/)
+- [Français - Belgique](fr-be/)
 - [fr-ca](fr-ca/)
 - [fr-fr](fr-fr/)
 - [हिन्दी](hi-001/)
