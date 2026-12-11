@@ -70,6 +70,8 @@ test_locales() {
         bg-bg \
         bho-in \
         bho-001 \
+        cs-001 \
+        cs-cz \
         vi-001
     do
         echo "$x"

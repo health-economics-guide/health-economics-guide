@@ -469,6 +469,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "सब {n} विषय देखीं",
   "translations": "अनुवाद: "
  },
+ "cs-001": {
+  "tagline": "Praktická příručka osvědčených postupů ekonomiky zdraví.",
+  "intro": "Tato příručka je určena lidem, kteří řídí zdravotnické a pečovatelské organizace: generálním ředitelům a vrcholovému vedení, ředitelům digitalizace a transformace, vedoucím produktů a programů, klinickým a pečovatelským odborníkům a provozním manažerům. Jejím východiskem je, že ve zdravotnictví ekonomika poskytuje rámce pro strategii, zdroje, spravedlnost a důvěru veřejnosti, nejen pro efektivnost.",
+  "start": "Začněte předmluvou",
+  "browse": "Projít všech {n} témat",
+  "translations": "Překlady: "
+ },
+ "cs-cz": {
+  "tagline": "Praktická příručka osvědčených postupů ekonomiky zdraví.",
+  "intro": "Tato příručka je určena lidem, kteří řídí zdravotnické a pečovatelské organizace: generálním ředitelům a vrcholovému vedení, ředitelům digitalizace a transformace, vedoucím produktů a programů, klinickým a pečovatelským odborníkům a provozním manažerům. Jejím východiskem je, že ve zdravotnictví ekonomika poskytuje rámce pro strategii, zdroje, spravedlnost a důvěru veřejnosti, nejen pro efektivnost.",
+  "start": "Začněte předmluvou",
+  "browse": "Projít všech {n} témat",
+  "translations": "Překlady: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -538,5 +552,7 @@ export const ENDONYMS: Record<string, string> = {
  "bg-001": "Български",
  "bg-bg": "Български (България)",
  "bho-in": "भोजपुरी (भारत)",
- "bho-001": "भोजपुरी"
+ "bho-001": "भोजपुरी",
+ "cs-001": "Čeština",
+ "cs-cz": "Čeština (Česko)"
 };

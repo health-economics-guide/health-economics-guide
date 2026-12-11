@@ -10,6 +10,8 @@
 - [বাংলা](bn-001/)
 - [bn-bd](bn-bd/)
 - [bn-in](bn-in/)
+- [Čeština](cs-001/)
+- [Čeština - Česko](cs-cz/)
 - [Cymraeg](cy-001/)
 - [cy-gb](cy-gb/)
 - [Dansk](da-001/)

@@ -95,6 +95,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | vi-vn, vi-001 | chủ đề (chủ đề) |
   | bg-001, bg-bg | теми (Тема) |
   | bho-001, bho-in | विषय (विषय) |
+  | cs-001, cs-cz | témata (Téma) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the

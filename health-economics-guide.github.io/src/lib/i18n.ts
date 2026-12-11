@@ -873,6 +873,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'ऊपर के पट्टी से भाषा बदलीं।',
     contentsLead: 'हर विषय अपने आप में पूरा बा। स्वास्थ्य अर्थशास्त्र के पाठ्यक्रम खातिर क्रम से पढ़ीं, भा सीधे ओह विषय पर जाईं जवन रउआ सामने के फैसला से मिलत होखे।',
     contentsDescription: 'स्वास्थ्य अर्थशास्त्र गाइड के पूरा विषय-सूची।'
+  },
+  'cs-001': {
+    siteName: 'Průvodce ekonomikou zdraví',
+    skipToContent: 'Přejít k hlavnímu obsahu',
+    home: 'Domů',
+    contents: 'Obsah',
+    glossary: 'Slovník pojmů',
+    index: 'Rejstřík',
+    source: 'Zdrojový kód',
+    ledBy: 'Vede:',
+    part: 'Část',
+    chapter: 'Téma',
+    previous: 'Předchozí',
+    next: 'Další',
+    frontMatter: 'Úvodní část',
+    reference: 'Referenční část',
+    onThisPage: 'Na této stránce',
+    pickerTheme: 'Vzhled',
+    pickerLocale: 'Jazyk',
+    pickerLink: 'Odkaz',
+    pickerTextSize: 'Velikost písma',
+    pickerShare: 'Sdílet',
+    pickerSearch: 'Hledat na tomto webu',
+    pickerSearchInput: 'Hledaný výraz',
+    pickerSearchSubmit: 'Hledat',
+    copyLabel: 'Kopírovat odkaz',
+    copiedLabel: 'Zkopírováno!',
+    copyFailedLabel: 'Kopírování se nezdařilo — zkopírujte adresu z adresního řádku',
+    readingIn: 'Čtete v jazyce',
+    switchLanguageHint: 'Jazyk změníte v horní liště.',
+    contentsLead: 'Každé téma stojí samostatně. Čtěte je popořadě jako kurz ekonomiky zdraví, nebo přejděte rovnou na téma, které odpovídá rozhodnutí, jež máte před sebou.',
+    contentsDescription: 'Úplný obsah Průvodce ekonomikou zdraví.'
   }
 };
 
@@ -910,6 +942,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['cs-cz'] = OVERRIDES['cs-001'];
 OVERRIDES['bho-001'] = OVERRIDES['bho-in'];
 OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
 OVERRIDES['ur-pk'] = OVERRIDES['ur-001'];
@@ -1106,6 +1139,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'प्रणाली, नीति आ प्राथमिकता',
     4: 'वैश्विक आ सामाजिक मुद्दा',
     5: 'डिजिटल, सॉफ्टवेयर आ प्रौद्योगिकी'
+  },
+  'cs-001': {
+    1: 'Základy',
+    2: 'Hodnocení a důkazy',
+    3: 'Systémy, politika a priority',
+    4: 'Globální a společenské otázky',
+    5: 'Digitalizace, software a technologie'
   }
 };
 
@@ -1142,6 +1182,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['cs-cz'] = PART_TITLE_OVERRIDES['cs-001'];
 PART_TITLE_OVERRIDES['bho-001'] = PART_TITLE_OVERRIDES['bho-in'];
 PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
 PART_TITLE_OVERRIDES['ur-pk'] = PART_TITLE_OVERRIDES['ur-001'];
@@ -1342,6 +1383,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'समाज स्वास्थ्य सेवा के कइसे संगठित, पोसित आ बाँटेला',
     4: 'एक प्रणाली से आगे स्वास्थ्य: व्यवहार, वैश्विक व्यापार आ वित्त, ग्रह, आ सार्वजनिक बातचीत',
     5: 'स्वास्थ्य प्रौद्योगिकी के अर्थशास्त्र: नवाचार, डिजिटल देखभाल, कृत्रिम बुद्धिमत्ता, सॉफ्टवेयर, रोबोटिक्स आ डेटा'
+  },
+  'cs-001': {
+    1: 'proč je zdraví ekonomicky odlišné a modely, které to vysvětlují',
+    2: 'nástroje analytika: oceňování výsledků, stavba modelů, prověřování tvrzení',
+    3: 'jak společnosti zdravotní péči organizují, financují a rozdělují',
+    4: 'zdraví za hranicí jednoho systému: chování, globální obchod a financování, planeta a veřejná debata',
+    5: 'ekonomika zdravotnických technologií: inovace, digitální péče, umělá inteligence, software, robotika a data'
   }
 };
 
@@ -1378,6 +1426,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['cs-cz'] = PART_TAGLINE_OVERRIDES['cs-001'];
 PART_TAGLINE_OVERRIDES['bho-001'] = PART_TAGLINE_OVERRIDES['bho-in'];
 PART_TAGLINE_OVERRIDES['bg-bg'] = PART_TAGLINE_OVERRIDES['bg-001'];
 PART_TAGLINE_OVERRIDES['ur-pk'] = PART_TAGLINE_OVERRIDES['ur-001'];

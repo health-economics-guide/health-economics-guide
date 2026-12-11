@@ -82,7 +82,9 @@ export const LOCALE_LABELS: Record<string, string> = {
   'bg-001': 'Български',
   'bg-bg': 'Български - България',
   'bho-in': 'भोजपुरी - भारत',
-  'bho-001': 'भोजपुरी'
+  'bho-001': 'भोजपुरी',
+  'cs-001': 'Čeština',
+  'cs-cz': 'Čeština - Česko'
 };
 
 /**
