@@ -49,6 +49,22 @@
   );
 
   /**
+   * The cross-locale topic slug map is large (hundreds of KB), so it is not
+   * embedded in every page. It is one static file, fetched the first time a
+   * reader switches language on a topic page.
+   */
+  let slugMapPromise: Promise<Record<string, Record<string, string>>> | undefined;
+  function loadSlugMap(): Promise<Record<string, Record<string, string>>> {
+    slugMapPromise ??= fetch('/locale-slugs.json')
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => {
+        slugMapPromise = undefined;
+        return {};
+      });
+    return slugMapPromise;
+  }
+
+  /**
    * Where switching to `newLocale` should go from the page showing now.
    *
    * A chapter page jumps to the *same chapter* in the new locale via the
@@ -57,11 +73,11 @@
    * locale's contents page, since locale-neutral pages (home, glossary,
    * index) have no per-locale equivalent to jump to.
    */
-  function targetPathForLocale(newLocale: string): string {
+  async function targetPathForLocale(newLocale: string): Promise<string> {
     const chapterMatch = page.url.pathname.match(/^\/[^/]+\/topics\/([^/]+)\/?$/);
     if (chapterMatch && page.data?.ref) {
       const key: string = page.data.ref.part === 0 ? 'front-matter' : page.data.ref.number;
-      const mapped = page.data.localeSlugMap?.[key]?.[newLocale];
+      const mapped = (await loadSlugMap())[key]?.[newLocale];
       if (mapped) return `/${newLocale}/topics/${mapped}/`;
     }
     return `/${newLocale}/contents/`;
@@ -76,7 +92,7 @@
    */
   let readyToNavigate = false;
 
-  function handleLocaleChange(newLocale: string): void {
+  async function handleLocaleChange(newLocale: string): Promise<void> {
     if (!readyToNavigate) {
       readyToNavigate = true;
       return;
@@ -84,7 +100,7 @@
     // Already reading this locale (e.g. the home page `/` just forwarded here on
     // the browser's language): stay on the page rather than jump to its contents.
     if (currentLocale && canonicalLocale(currentLocale) === canonicalLocale(newLocale)) return;
-    const target = targetPathForLocale(newLocale);
+    const target = await targetPathForLocale(newLocale);
     if (target === page.url.pathname) return;
     // `target` can be a cross-locale chapter slug from `localeSlugMap`; if that
     // ever drifts and the route doesn't resolve, land on the locale's contents
