@@ -546,6 +546,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Selaa kaikkia {n} aihetta",
   "translations": "Käännökset: "
  },
+ "ga-001": {
+  "tagline": "Lámhleabhar praiticiúil de dhea-chleachtais san eacnamaíocht sláinte.",
+  "intro": "Tá an treoir seo do na daoine a stiúrann eagraíochtaí sláinte agus cúraim: príomhfheidhmeannaigh agus ceannairí sinsearacha, stiúrthóirí digiteacha agus claochlaithe, ceannairí táirgí agus cláir, gairmithe cliniciúla agus cúraim, agus bainisteoirí oibríochtúla. Is é a bhunphrionsabal go soláthraíonn an eacnamaíocht, i gcúrsaí sláinte, na creataí le haghaidh straitéise, leithdháilte acmhainní, cothromais, agus muiníne poiblí, ní héifeachtúlacht amháin.",
+  "start": "Tosaigh leis an mbrollach",
+  "browse": "Brabhsáil gach topaic ({n})",
+  "translations": "Aistriúcháin: "
+ },
+ "ga-ie": {
+  "tagline": "Lámhleabhar praiticiúil de dhea-chleachtais san eacnamaíocht sláinte.",
+  "intro": "Tá an treoir seo do na daoine a stiúrann eagraíochtaí sláinte agus cúraim: príomhfheidhmeannaigh agus ceannairí sinsearacha, stiúrthóirí digiteacha agus claochlaithe, ceannairí táirgí agus cláir, gairmithe cliniciúla agus cúraim, agus bainisteoirí oibríochtúla. Is é a bhunphrionsabal go soláthraíonn an eacnamaíocht, i gcúrsaí sláinte, na creataí le haghaidh straitéise, leithdháilte acmhainní, cothromais, agus muiníne poiblí, ní héifeachtúlacht amháin.",
+  "start": "Tosaigh leis an mbrollach",
+  "browse": "Brabhsáil gach topaic ({n})",
+  "translations": "Aistriúcháin: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -626,5 +640,7 @@ export const ENDONYMS: Record<string, string> = {
  "fa-001": "فارسی",
  "fa-ir": "فارسی (ایران)",
  "fi-001": "Suomi",
- "fi-fi": "Suomi (Suomi)"
+ "fi-fi": "Suomi (Suomi)",
+ "ga-001": "Gaeilge",
+ "ga-ie": "Gaeilge (Éire)"
 };

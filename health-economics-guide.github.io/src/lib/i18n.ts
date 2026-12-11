@@ -1033,6 +1033,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Vaihda kieltä yläpalkista.',
     contentsLead: 'Jokainen aihe on itsenäinen. Lue ne järjestyksessä terveystaloustieteen kurssina tai siirry suoraan aiheeseen, joka vastaa edessäsi olevaa päätöstä.',
     contentsDescription: 'Terveystaloustieteen oppaan täydellinen sisällysluettelo.'
+  },
+  'ga-001': {
+    siteName: 'Treoir Eacnamaíochta Sláinte',
+    skipToContent: 'Léim chuig an bpríomhábhar',
+    home: 'Baile',
+    contents: 'Clár ábhair',
+    glossary: 'Gluais',
+    index: 'Innéacs',
+    source: 'Foinse',
+    ledBy: 'Ceannaire:',
+    part: 'Cuid',
+    chapter: 'Topaic',
+    previous: 'Roimhe seo',
+    next: 'Ar aghaidh',
+    frontMatter: 'Réamhábhar',
+    reference: 'Tagairt',
+    onThisPage: 'Ar an leathanach seo',
+    pickerTheme: 'Téama',
+    pickerLocale: 'Teanga',
+    pickerLink: 'Nasc',
+    pickerTextSize: 'Méid an téacs',
+    pickerShare: 'Comhroinn',
+    pickerSearch: 'Cuardaigh an suíomh seo',
+    pickerSearchInput: 'Téarma cuardaigh',
+    pickerSearchSubmit: 'Cuardaigh',
+    copyLabel: 'Cóipeáil an nasc',
+    copiedLabel: 'Cóipeáilte!',
+    copyFailedLabel: 'Theip ar an gcóipeáil — cóipeáil an seoladh ón mbarra seoltaí',
+    readingIn: 'Á léamh i',
+    switchLanguageHint: 'Athraigh an teanga ón mbarra uachtair.',
+    contentsLead: 'Tá gach topaic neamhspleách. Léigh i ndiaidh a chéile iad mar chúrsa san eacnamaíocht sláinte, nó téigh díreach chuig an topaic a oireann don chinneadh atá romhat.',
+    contentsDescription: 'Clár ábhair iomlán na Treorach Eacnamaíochta Sláinte.'
   }
 };
 
@@ -1070,6 +1102,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['ga-ie'] = OVERRIDES['ga-001'];
 OVERRIDES['fi-fi'] = OVERRIDES['fi-001'];
 OVERRIDES['fa-ir'] = OVERRIDES['fa-001'];
 OVERRIDES['et-001'] = OVERRIDES['et-ee'];
@@ -1307,6 +1340,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Järjestelmät, politiikka ja painopisteet',
     4: 'Globaalit ja yhteiskunnalliset kysymykset',
     5: 'Digitaalisuus, ohjelmistot ja teknologia'
+  },
+  'ga-001': {
+    1: 'Bunphrionsabail',
+    2: 'Meastóireacht agus Fianaise',
+    3: 'Córais, Beartas agus Tosaíochtaí',
+    4: 'Saincheisteanna Domhanda agus Sochaíocha',
+    5: 'Digiteach, Bogearraí, agus Teicneolaíocht'
   }
 };
 
@@ -1343,6 +1383,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['ga-ie'] = PART_TITLE_OVERRIDES['ga-001'];
 PART_TITLE_OVERRIDES['fi-fi'] = PART_TITLE_OVERRIDES['fi-001'];
 PART_TITLE_OVERRIDES['fa-ir'] = PART_TITLE_OVERRIDES['fa-001'];
 PART_TITLE_OVERRIDES['et-001'] = PART_TITLE_OVERRIDES['et-ee'];
@@ -1584,6 +1625,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'miten yhteiskunnat järjestävät, rahoittavat ja jakavat terveydenhuoltoa',
     4: 'terveys yhden järjestelmän tuolla puolen: käyttäytyminen, globaali kauppa ja rahoitus, planeetta ja julkinen keskustelu',
     5: 'terveysteknologian taloustiede: innovaatio, digitaalinen hoito, tekoäly, ohjelmistot, robotiikka ja data'
+  },
+  'ga-001': {
+    1: 'cén fáth a bhfuil sláinte difriúil go heacnamaíoch, agus na samhlacha a mhíníonn é',
+    2: 'uirlisí an anailísí: torthaí a luacháil, samhlacha a thógáil, éilimh a thástáil',
+    3: 'an chaoi a n-eagraíonn, a mhaoiníonn, agus a roinneann sochaithe cúram sláinte',
+    4: 'sláinte thar aon chóras amháin: iompar, trádáil agus maoiniú domhanda, an pláinéad, agus an comhrá poiblí',
+    5: 'eacnamaíocht na teicneolaíochta sláinte: nuálaíocht, cúram digiteach, intleacht shaorga, bogearraí, róbataic, agus sonraí'
   }
 };
 
@@ -1620,6 +1668,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['ga-ie'] = PART_TAGLINE_OVERRIDES['ga-001'];
 PART_TAGLINE_OVERRIDES['fi-fi'] = PART_TAGLINE_OVERRIDES['fi-001'];
 PART_TAGLINE_OVERRIDES['fa-ir'] = PART_TAGLINE_OVERRIDES['fa-001'];
 PART_TAGLINE_OVERRIDES['et-001'] = PART_TAGLINE_OVERRIDES['et-ee'];

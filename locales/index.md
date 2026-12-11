@@ -39,6 +39,8 @@
 - [Français - Belgique](fr-be/)
 - [fr-ca](fr-ca/)
 - [fr-fr](fr-fr/)
+- [Gaeilge](ga-001/)
+- [Gaeilge - Éire](ga-ie/)
 - [हिन्दी](hi-001/)
 - [hi-in](hi-in/)
 - [Bahasa Indonesia](id-001/)
