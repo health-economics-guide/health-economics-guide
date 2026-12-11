@@ -99,6 +99,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | el-001, el-gr, el-cy | θέματα (Θέμα) |
   | et-001, et-ee | teemad (Teema) |
   | fa-001, fa-ir | موضوعات (موضوع) |
+  | fi-001, fi-fi | aiheet (Aihe) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the

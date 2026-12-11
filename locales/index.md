@@ -33,6 +33,8 @@
 - [Eesti - Eesti](et-ee/)
 - [فارسی](fa-001/)
 - [فارسی - ایران](fa-ir/)
+- [Suomi](fi-001/)
+- [Suomi - Suomi](fi-fi/)
 - [Français](fr-001/)
 - [Français - Belgique](fr-be/)
 - [fr-ca](fr-ca/)

@@ -532,6 +532,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "مرور همه {n} موضوع",
   "translations": "ترجمه‌ها: "
  },
+ "fi-001": {
+  "tagline": "Käytännön käsikirja terveystaloustieteen parhaista käytännöistä.",
+  "intro": "Tämä opas on tarkoitettu terveys- ja hoivaorganisaatioita johtaville: toimitusjohtajille ja ylimmälle johdolle, digitalisaation ja muutoksen johtajille, tuote- ja ohjelmavastaaville, kliinisille ja hoivan ammattilaisille sekä operatiivisille esihenkilöille. Sen lähtökohta on, että terveydenhuollossa taloustiede tarjoaa kehykset strategialle, resursoinnille, oikeudenmukaisuudelle ja yleisön luottamukselle, ei pelkästään tehokkuudelle.",
+  "start": "Aloita esipuheesta",
+  "browse": "Selaa kaikkia {n} aihetta",
+  "translations": "Käännökset: "
+ },
+ "fi-fi": {
+  "tagline": "Käytännön käsikirja terveystaloustieteen parhaista käytännöistä.",
+  "intro": "Tämä opas on tarkoitettu terveys- ja hoivaorganisaatioita johtaville: toimitusjohtajille ja ylimmälle johdolle, digitalisaation ja muutoksen johtajille, tuote- ja ohjelmavastaaville, kliinisille ja hoivan ammattilaisille sekä operatiivisille esihenkilöille. Sen lähtökohta on, että terveydenhuollossa taloustiede tarjoaa kehykset strategialle, resursoinnille, oikeudenmukaisuudelle ja yleisön luottamukselle, ei pelkästään tehokkuudelle.",
+  "start": "Aloita esipuheesta",
+  "browse": "Selaa kaikkia {n} aihetta",
+  "translations": "Käännökset: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -610,5 +624,7 @@ export const ENDONYMS: Record<string, string> = {
  "et-ee": "Eesti (Eesti)",
  "et-001": "Eesti",
  "fa-001": "فارسی",
- "fa-ir": "فارسی (ایران)"
+ "fa-ir": "فارسی (ایران)",
+ "fi-001": "Suomi",
+ "fi-fi": "Suomi (Suomi)"
 };

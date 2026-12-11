@@ -91,7 +91,9 @@ export const LOCALE_LABELS: Record<string, string> = {
   'et-ee': 'Eesti - Eesti',
   'et-001': 'Eesti',
   'fa-001': 'فارسی',
-  'fa-ir': 'فارسی - ایران'
+  'fa-ir': 'فارسی - ایران',
+  'fi-001': 'Suomi',
+  'fi-fi': 'Suomi - Suomi'
 };
 
 /**
