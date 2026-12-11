@@ -969,6 +969,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Keelt saate vahetada ülemisel ribal.',
     contentsLead: 'Iga teema on iseseisev. Lugege neid järjest terviseökonoomika kursusena või minge otse teema juurde, mis vastab teie ees seisvale otsusele.',
     contentsDescription: 'Terviseökonoomika juhendi täielik sisukord.'
+  },
+  'fa-001': {
+    siteName: 'راهنمای اقتصاد سلامت',
+    skipToContent: 'رفتن به محتوای اصلی',
+    home: 'خانه',
+    contents: 'فهرست مطالب',
+    glossary: 'واژه‌نامه',
+    index: 'نمایه',
+    source: 'کد منبع',
+    ledBy: 'به رهبری',
+    part: 'بخش',
+    chapter: 'موضوع',
+    previous: 'قبلی',
+    next: 'بعدی',
+    frontMatter: 'صفحات آغازین',
+    reference: 'مرجع',
+    onThisPage: 'در این صفحه',
+    pickerTheme: 'پوسته',
+    pickerLocale: 'زبان',
+    pickerLink: 'پیوند',
+    pickerTextSize: 'اندازه متن',
+    pickerShare: 'هم‌رسانی',
+    pickerSearch: 'جست‌وجو در این وبگاه',
+    pickerSearchInput: 'عبارت جست‌وجو',
+    pickerSearchSubmit: 'جست‌وجو',
+    copyLabel: 'رونوشت پیوند',
+    copiedLabel: 'رونوشت شد!',
+    copyFailedLabel: 'رونوشت ناموفق بود — نشانی را از نوار نشانی رونوشت کنید',
+    readingIn: 'در حال خواندن به',
+    switchLanguageHint: 'زبان را از نوار بالا تغییر دهید.',
+    contentsLead: 'هر موضوع مستقل است. آن‌ها را به ترتیب چون دوره‌ای در اقتصاد سلامت بخوانید یا مستقیم به موضوعی بروید که با تصمیم پیش رویتان همخوان است.',
+    contentsDescription: 'فهرست کامل مطالب راهنمای اقتصاد سلامت.'
   }
 };
 
@@ -1006,6 +1038,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['fa-ir'] = OVERRIDES['fa-001'];
 OVERRIDES['et-001'] = OVERRIDES['et-ee'];
 OVERRIDES['el-cy'] = OVERRIDES['el-001'];
 OVERRIDES['el-gr'] = OVERRIDES['el-001'];
@@ -1227,6 +1260,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Süsteemid, poliitika ja prioriteedid',
     4: 'Globaalsed ja ühiskondlikud küsimused',
     5: 'Digi, tarkvara ja tehnoloogia'
+  },
+  'fa-001': {
+    1: 'مبانی',
+    2: 'ارزیابی و شواهد',
+    3: 'نظام‌ها، سیاست و اولویت‌ها',
+    4: 'مسائل جهانی و اجتماعی',
+    5: 'دیجیتال، نرم‌افزار و فناوری'
   }
 };
 
@@ -1263,6 +1303,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['fa-ir'] = PART_TITLE_OVERRIDES['fa-001'];
 PART_TITLE_OVERRIDES['et-001'] = PART_TITLE_OVERRIDES['et-ee'];
 PART_TITLE_OVERRIDES['el-cy'] = PART_TITLE_OVERRIDES['el-001'];
 PART_TITLE_OVERRIDES['el-gr'] = PART_TITLE_OVERRIDES['el-001'];
@@ -1488,6 +1529,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'kuidas ühiskonnad tervishoidu korraldavad, rahastavad ja jaotavad',
     4: 'tervis väljaspool üht süsteemi: käitumine, ülemaailmne kaubandus ja rahastamine, planeet ja avalik arutelu',
     5: 'tervisetehnoloogia ökonoomika: innovatsioon, digihooldus, tehisintellekt, tarkvara, robootika ja andmed'
+  },
+  'fa-001': {
+    1: 'چرا سلامت از نظر اقتصادی متفاوت است و مدل‌هایی که توضیحش می‌دهند',
+    2: 'جعبه‌ابزار تحلیلگر: ارزش‌گذاری پیامدها، ساختن مدل‌ها، آزمودن ادعاها',
+    3: 'جوامع مراقبت سلامت را چگونه سازمان می‌دهند، تأمین مالی و تقسیم می‌کنند',
+    4: 'سلامت فراتر از یک نظام: رفتار، تجارت و تأمین مالی جهانی، سیاره و گفت‌وگوی عمومی',
+    5: 'اقتصاد فناوری سلامت: نوآوری، مراقبت دیجیتال، هوش مصنوعی، نرم‌افزار، رباتیک و داده'
   }
 };
 
@@ -1524,6 +1572,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['fa-ir'] = PART_TAGLINE_OVERRIDES['fa-001'];
 PART_TAGLINE_OVERRIDES['et-001'] = PART_TAGLINE_OVERRIDES['et-ee'];
 PART_TAGLINE_OVERRIDES['el-cy'] = PART_TAGLINE_OVERRIDES['el-001'];
 PART_TAGLINE_OVERRIDES['el-gr'] = PART_TAGLINE_OVERRIDES['el-001'];

@@ -31,6 +31,8 @@
 - [es-mx](es-mx/)
 - [Eesti](et-001/)
 - [Eesti - Eesti](et-ee/)
+- [فارسی](fa-001/)
+- [فارسی - ایران](fa-ir/)
 - [Français](fr-001/)
 - [Français - Belgique](fr-be/)
 - [fr-ca](fr-ca/)

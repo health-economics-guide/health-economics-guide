@@ -89,7 +89,9 @@ export const LOCALE_LABELS: Record<string, string> = {
   'el-gr': 'Ελληνικά - Ελλάδα',
   'el-cy': 'Ελληνικά - Κύπρος',
   'et-ee': 'Eesti - Eesti',
-  'et-001': 'Eesti'
+  'et-001': 'Eesti',
+  'fa-001': 'فارسی',
+  'fa-ir': 'فارسی - ایران'
 };
 
 /**
@@ -143,7 +145,7 @@ export function languageName(code: string): string {
 }
 
 /** Right-to-left locale codes among the ones this site publishes. */
-export const RTL_LOCALES: ReadonlySet<string> = new Set(['ar-001', 'ur-001', 'ur-pk']);
+export const RTL_LOCALES: ReadonlySet<string> = new Set(['ar-001', 'ur-001', 'ur-pk', 'fa-001', 'fa-ir']);
 
 export function localeDir(code: string): 'ltr' | 'rtl' {
   return RTL_LOCALES.has(canonicalLocale(code)) ? 'rtl' : 'ltr';
