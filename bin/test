@@ -65,6 +65,7 @@ test_locales() {
         it-001 \
         da-dk \
         fr-be \
+        ur-pk \
         vi-001
     do
         echo "$x"

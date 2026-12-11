@@ -77,7 +77,8 @@ export const LOCALE_LABELS: Record<string, string> = {
   'cy-ar': 'Cymraeg - Ariannin',
   'de-at': 'Deutsch - Österreich',
   'da-dk': 'Dansk - Danmark',
-  'fr-be': 'Français - Belgique'
+  'fr-be': 'Français - Belgique',
+  'ur-pk': 'اردو - پاکستان'
 };
 
 /**
@@ -131,7 +132,7 @@ export function languageName(code: string): string {
 }
 
 /** Right-to-left locale codes among the ones this site publishes. */
-export const RTL_LOCALES: ReadonlySet<string> = new Set(['ar-001', 'ur-001']);
+export const RTL_LOCALES: ReadonlySet<string> = new Set(['ar-001', 'ur-001', 'ur-pk']);
 
 export function localeDir(code: string): 'ltr' | 'rtl' {
   return RTL_LOCALES.has(canonicalLocale(code)) ? 'rtl' : 'ltr';

@@ -434,6 +434,13 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Parcourir les {n} sujets",
   "translations": "Traductions: "
  },
+ "ur-pk": {
+  "tagline": "صحت کی معاشیات کے بہترین طریقوں کا ایک عملی دستی۔",
+  "intro": "یہ رہنما ان لوگوں کے لیے ہے جو صحت اور نگہداشت کے اداروں کو چلاتے ہیں: چیف ایگزیکٹو اور سینئر قائدین، ڈیجیٹل اور تبدیلی کے ڈائریکٹر، مصنوعات اور پروگرام کے سربراہ، طبی اور نگہداشتی پیشہ ور افراد، اور آپریشنل مینیجر۔ اس کا بنیادی نکتہ: صحت میں معاشیات محض کارکردگی نہیں بلکہ حکمتِ عملی، وسائل، مساوات اور عوامی اعتماد کے لیے فریم ورک فراہم کرتی ہے۔",
+  "start": "دیباچے سے آغاز کریں",
+  "browse": "تمام {n} موضوعات دیکھیں",
+  "translations": "تراجم: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -498,5 +505,6 @@ export const ENDONYMS: Record<string, string> = {
  "cy-ar": "Cymraeg (Ariannin)",
  "de-at": "Deutsch (Österreich)",
  "da-dk": "Dansk (Danmark)",
- "fr-be": "Français (Belgique)"
+ "fr-be": "Français (Belgique)",
+ "ur-pk": "اردو (پاکستان)"
 };
