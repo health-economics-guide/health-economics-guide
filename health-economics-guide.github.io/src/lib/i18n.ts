@@ -809,6 +809,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     contentsLead:
       'ہر موضوع اپنی جگہ مکمل ہے۔ صحت کی معاشیات کے ایک کورس کے طور پر شروع سے آخر تک پڑھیں، یا براہ راست اُس موضوع پر جائیں جو آپ کے سامنے موجود فیصلے سے مطابقت رکھتا ہے۔',
     contentsDescription: 'صحت کی معاشیات کی رہنما کتاب کی مکمل فہرست۔'
+  },
+  'bg-001': {
+    siteName: 'Наръчник по здравна икономика',
+    skipToContent: 'Към основното съдържание',
+    home: 'Начало',
+    contents: 'Съдържание',
+    glossary: 'Речник',
+    index: 'Показалец',
+    source: 'Изходен код',
+    ledBy: 'Под ръководството на',
+    part: 'Част',
+    chapter: 'Тема',
+    previous: 'Предишна',
+    next: 'Следваща',
+    frontMatter: 'Уводни материали',
+    reference: 'Справочни материали',
+    onThisPage: 'На тази страница',
+    pickerTheme: 'Тема на оформлението',
+    pickerLocale: 'Език',
+    pickerLink: 'Връзки',
+    pickerTextSize: 'Размер на текста',
+    pickerShare: 'Споделяне',
+    pickerSearch: 'Търсене в сайта',
+    pickerSearchInput: 'Думи за търсене',
+    pickerSearchSubmit: 'Търсене',
+    copyLabel: 'Копиране на връзката',
+    copiedLabel: 'Копирано!',
+    copyFailedLabel: 'Копирането не успя — копирайте адреса от адресната лента',
+    readingIn: 'Четете на',
+    switchLanguageHint: 'Сменете езика от менюто в горната лента.',
+    contentsLead: 'Всяка тема е самостоятелна. Четете поред като курс по здравна икономика или отидете направо към темата, която отговаря на решението пред вас.',
+    contentsDescription: 'Пълното съдържание на Наръчника по здравна икономика.'
   }
 };
 
@@ -846,6 +878,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
 OVERRIDES['ur-pk'] = OVERRIDES['ur-001'];
 OVERRIDES['fr-be'] = OVERRIDES['fr-001'];
 OVERRIDES['da-dk'] = OVERRIDES['da-001'];
@@ -1026,6 +1059,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'نظام، پالیسی اور ترجیحات',
     4: 'عالمی اور معاشرتی مسائل',
     5: 'ڈیجیٹل، سافٹ ویئر اور ٹیکنالوجی'
+  },
+  'bg-001': {
+    1: 'Основи',
+    2: 'Оценка и доказателства',
+    3: 'Системи, политика и приоритети',
+    4: 'Глобални и обществени въпроси',
+    5: 'Дигитално здраве, софтуер и технологии'
   }
 };
 
@@ -1062,6 +1102,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
 PART_TITLE_OVERRIDES['ur-pk'] = PART_TITLE_OVERRIDES['ur-001'];
 PART_TITLE_OVERRIDES['fr-be'] = PART_TITLE_OVERRIDES['fr-001'];
 PART_TITLE_OVERRIDES['da-dk'] = PART_TITLE_OVERRIDES['da-001'];
@@ -1246,6 +1287,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'معاشرے صحت کی دیکھ بھال کو کیسے منظم، مالی طور پر معاون، اور تقسیم کرتے ہیں',
     4: 'ایک نظام سے آگے صحت: رویہ، عالمی تجارت و مالیات، سیارہ، اور عوامی گفتگو',
     5: 'صحت ٹیکنالوجی کی معاشیات: ایجاد، ڈیجیٹل نگہداشت، مصنوعی ذہانت، سافٹ ویئر، روبوٹکس، اور ڈیٹا'
+  },
+  'bg-001': {
+    1: 'защо здравето е икономически различно и моделите, които го обясняват',
+    2: 'инструментариумът на анализатора: остойностяване на резултати, изграждане на модели, проверка на твърдения',
+    3: 'как обществата организират, финансират и разпределят здравните грижи',
+    4: 'здравето отвъд една система: поведение, световна търговия и финансиране, планетата и общественият разговор',
+    5: 'икономиката на здравните технологии: иновации, дигитални грижи, изкуствен интелект, софтуер, роботика и данни'
   }
 };
 
@@ -1282,6 +1330,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['bg-bg'] = PART_TAGLINE_OVERRIDES['bg-001'];
 PART_TAGLINE_OVERRIDES['ur-pk'] = PART_TAGLINE_OVERRIDES['ur-001'];
 PART_TAGLINE_OVERRIDES['fr-be'] = PART_TAGLINE_OVERRIDES['fr-001'];
 PART_TAGLINE_OVERRIDES['da-dk'] = PART_TAGLINE_OVERRIDES['da-001'];

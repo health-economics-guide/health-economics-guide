@@ -78,7 +78,9 @@ export const LOCALE_LABELS: Record<string, string> = {
   'de-at': 'Deutsch - Österreich',
   'da-dk': 'Dansk - Danmark',
   'fr-be': 'Français - Belgique',
-  'ur-pk': 'اردو - پاکستان'
+  'ur-pk': 'اردو - پاکستان',
+  'bg-001': 'Български',
+  'bg-bg': 'Български - България'
 };
 
 /**
