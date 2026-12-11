@@ -84,7 +84,10 @@ export const LOCALE_LABELS: Record<string, string> = {
   'bho-in': 'भोजपुरी - भारत',
   'bho-001': 'भोजपुरी',
   'cs-001': 'Čeština',
-  'cs-cz': 'Čeština - Česko'
+  'cs-cz': 'Čeština - Česko',
+  'el-001': 'Ελληνικά',
+  'el-gr': 'Ελληνικά - Ελλάδα',
+  'el-cy': 'Ελληνικά - Κύπρος'
 };
 
 /**

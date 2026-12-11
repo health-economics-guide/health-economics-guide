@@ -905,6 +905,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Jazyk změníte v horní liště.',
     contentsLead: 'Každé téma stojí samostatně. Čtěte je popořadě jako kurz ekonomiky zdraví, nebo přejděte rovnou na téma, které odpovídá rozhodnutí, jež máte před sebou.',
     contentsDescription: 'Úplný obsah Průvodce ekonomikou zdraví.'
+  },
+  'el-001': {
+    siteName: 'Οδηγός οικονομικών της υγείας',
+    skipToContent: 'Μετάβαση στο κύριο περιεχόμενο',
+    home: 'Αρχική',
+    contents: 'Περιεχόμενα',
+    glossary: 'Γλωσσάριο',
+    index: 'Ευρετήριο',
+    source: 'Πηγαίος κώδικας',
+    ledBy: 'Με επικεφαλής:',
+    part: 'Μέρος',
+    chapter: 'Θέμα',
+    previous: 'Προηγούμενο',
+    next: 'Επόμενο',
+    frontMatter: 'Εισαγωγικό υλικό',
+    reference: 'Υλικό αναφοράς',
+    onThisPage: 'Σε αυτή τη σελίδα',
+    pickerTheme: 'Θέμα εμφάνισης',
+    pickerLocale: 'Γλώσσα',
+    pickerLink: 'Σύνδεσμος',
+    pickerTextSize: 'Μέγεθος κειμένου',
+    pickerShare: 'Κοινοποίηση',
+    pickerSearch: 'Αναζήτηση σε αυτόν τον ιστότοπο',
+    pickerSearchInput: 'Όρος αναζήτησης',
+    pickerSearchSubmit: 'Αναζήτηση',
+    copyLabel: 'Αντιγραφή συνδέσμου',
+    copiedLabel: 'Αντιγράφηκε!',
+    copyFailedLabel: 'Η αντιγραφή απέτυχε — αντιγράψτε τη διεύθυνση από τη γραμμή διευθύνσεων',
+    readingIn: 'Διαβάζετε στα',
+    switchLanguageHint: 'Αλλάξτε γλώσσα από την επάνω γραμμή.',
+    contentsLead: 'Κάθε θέμα στέκει αυτόνομα. Διαβάστε τα με τη σειρά ως μάθημα οικονομικών της υγείας ή πηγαίνετε κατευθείαν στο θέμα που ταιριάζει με την απόφαση που έχετε μπροστά σας.',
+    contentsDescription: 'Τα πλήρη περιεχόμενα του Οδηγού οικονομικών της υγείας.'
   }
 };
 
@@ -942,6 +974,8 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['el-cy'] = OVERRIDES['el-001'];
+OVERRIDES['el-gr'] = OVERRIDES['el-001'];
 OVERRIDES['cs-cz'] = OVERRIDES['cs-001'];
 OVERRIDES['bho-001'] = OVERRIDES['bho-in'];
 OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
@@ -1146,6 +1180,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Systémy, politika a priority',
     4: 'Globální a společenské otázky',
     5: 'Digitalizace, software a technologie'
+  },
+  'el-001': {
+    1: 'Θεμέλια',
+    2: 'Αξιολόγηση και τεκμηρίωση',
+    3: 'Συστήματα, πολιτική και προτεραιότητες',
+    4: 'Παγκόσμια και κοινωνικά ζητήματα',
+    5: 'Ψηφιακά, λογισμικό και τεχνολογία'
   }
 };
 
@@ -1182,6 +1223,8 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['el-cy'] = PART_TITLE_OVERRIDES['el-001'];
+PART_TITLE_OVERRIDES['el-gr'] = PART_TITLE_OVERRIDES['el-001'];
 PART_TITLE_OVERRIDES['cs-cz'] = PART_TITLE_OVERRIDES['cs-001'];
 PART_TITLE_OVERRIDES['bho-001'] = PART_TITLE_OVERRIDES['bho-in'];
 PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
@@ -1390,6 +1433,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'jak společnosti zdravotní péči organizují, financují a rozdělují',
     4: 'zdraví za hranicí jednoho systému: chování, globální obchod a financování, planeta a veřejná debata',
     5: 'ekonomika zdravotnických technologií: inovace, digitální péče, umělá inteligence, software, robotika a data'
+  },
+  'el-001': {
+    1: 'γιατί η υγεία διαφέρει οικονομικά και τα μοντέλα που το εξηγούν',
+    2: 'η εργαλειοθήκη του αναλυτή: αποτίμηση αποτελεσμάτων, κατασκευή μοντέλων, δοκιμή ισχυρισμών',
+    3: 'πώς οι κοινωνίες οργανώνουν, χρηματοδοτούν και μοιράζουν την υγειονομική περίθαλψη',
+    4: 'η υγεία πέρα από ένα σύστημα: συμπεριφορά, παγκόσμιο εμπόριο και χρηματοδότηση, ο πλανήτης και ο δημόσιος διάλογος',
+    5: 'τα οικονομικά της τεχνολογίας υγείας: καινοτομία, ψηφιακή φροντίδα, τεχνητή νοημοσύνη, λογισμικό, ρομποτική και δεδομένα'
   }
 };
 
@@ -1426,6 +1476,8 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['el-cy'] = PART_TAGLINE_OVERRIDES['el-001'];
+PART_TAGLINE_OVERRIDES['el-gr'] = PART_TAGLINE_OVERRIDES['el-001'];
 PART_TAGLINE_OVERRIDES['cs-cz'] = PART_TAGLINE_OVERRIDES['cs-001'];
 PART_TAGLINE_OVERRIDES['bho-001'] = PART_TAGLINE_OVERRIDES['bho-in'];
 PART_TAGLINE_OVERRIDES['bg-bg'] = PART_TAGLINE_OVERRIDES['bg-001'];

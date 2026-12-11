@@ -96,6 +96,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | bg-001, bg-bg | теми (Тема) |
   | bho-001, bho-in | विषय (विषय) |
   | cs-001, cs-cz | témata (Téma) |
+  | el-001, el-gr, el-cy | θέματα (Θέμα) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the
