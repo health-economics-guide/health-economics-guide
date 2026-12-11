@@ -68,6 +68,8 @@ test_locales() {
         ur-pk \
         bg-001 \
         bg-bg \
+        bho-in \
+        bho-001 \
         vi-001
     do
         echo "$x"

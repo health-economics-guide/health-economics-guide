@@ -841,6 +841,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Сменете езика от менюто в горната лента.',
     contentsLead: 'Всяка тема е самостоятелна. Четете поред като курс по здравна икономика или отидете направо към темата, която отговаря на решението пред вас.',
     contentsDescription: 'Пълното съдържание на Наръчника по здравна икономика.'
+  },
+  'bho-in': {
+    siteName: 'स्वास्थ्य अर्थशास्त्र गाइड',
+    skipToContent: 'मुख्य सामग्री पर जाईं',
+    home: 'होम',
+    contents: 'विषय-सूची',
+    glossary: 'शब्दावली',
+    index: 'अनुक्रमणिका',
+    source: 'स्रोत',
+    ledBy: 'अगुवाई:',
+    part: 'भाग',
+    chapter: 'विषय',
+    previous: 'पिछिला',
+    next: 'अगिला',
+    frontMatter: 'शुरुआती सामग्री',
+    reference: 'संदर्भ',
+    onThisPage: 'एह पन्ना पर',
+    pickerTheme: 'थीम',
+    pickerLocale: 'भाषा',
+    pickerLink: 'लिंक',
+    pickerTextSize: 'अक्षर के आकार',
+    pickerShare: 'साझा करीं',
+    pickerSearch: 'एह साइट में खोजीं',
+    pickerSearchInput: 'खोज शब्द',
+    pickerSearchSubmit: 'खोजीं',
+    copyLabel: 'लिंक कॉपी करीं',
+    copiedLabel: 'कॉपी हो गइल!',
+    copyFailedLabel: 'कॉपी ना भइल — एकरा बदले पता पट्टी से कॉपी करीं',
+    readingIn: 'रउआ एह भाषा में पढ़त बानी',
+    switchLanguageHint: 'ऊपर के पट्टी से भाषा बदलीं।',
+    contentsLead: 'हर विषय अपने आप में पूरा बा। स्वास्थ्य अर्थशास्त्र के पाठ्यक्रम खातिर क्रम से पढ़ीं, भा सीधे ओह विषय पर जाईं जवन रउआ सामने के फैसला से मिलत होखे।',
+    contentsDescription: 'स्वास्थ्य अर्थशास्त्र गाइड के पूरा विषय-सूची।'
   }
 };
 
@@ -878,6 +910,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['bho-001'] = OVERRIDES['bho-in'];
 OVERRIDES['bg-bg'] = OVERRIDES['bg-001'];
 OVERRIDES['ur-pk'] = OVERRIDES['ur-001'];
 OVERRIDES['fr-be'] = OVERRIDES['fr-001'];
@@ -1066,6 +1099,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Системи, политика и приоритети',
     4: 'Глобални и обществени въпроси',
     5: 'Дигитално здраве, софтуер и технологии'
+  },
+  'bho-in': {
+    1: 'बुनियाद',
+    2: 'मूल्यांकन आ साक्ष्य',
+    3: 'प्रणाली, नीति आ प्राथमिकता',
+    4: 'वैश्विक आ सामाजिक मुद्दा',
+    5: 'डिजिटल, सॉफ्टवेयर आ प्रौद्योगिकी'
   }
 };
 
@@ -1102,6 +1142,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['bho-001'] = PART_TITLE_OVERRIDES['bho-in'];
 PART_TITLE_OVERRIDES['bg-bg'] = PART_TITLE_OVERRIDES['bg-001'];
 PART_TITLE_OVERRIDES['ur-pk'] = PART_TITLE_OVERRIDES['ur-001'];
 PART_TITLE_OVERRIDES['fr-be'] = PART_TITLE_OVERRIDES['fr-001'];
@@ -1294,6 +1335,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'как обществата организират, финансират и разпределят здравните грижи',
     4: 'здравето отвъд една система: поведение, световна търговия и финансиране, планетата и общественият разговор',
     5: 'икономиката на здравните технологии: иновации, дигитални грижи, изкуствен интелект, софтуер, роботика и данни'
+  },
+  'bho-in': {
+    1: 'स्वास्थ्य आर्थिक रूप से अलग काहे बा, आ एकरा के समझावे वाला मॉडल',
+    2: 'विश्लेषक के औजार पेटी: नतीजा आँकल, मॉडल बनावल, दावा जाँचल',
+    3: 'समाज स्वास्थ्य सेवा के कइसे संगठित, पोसित आ बाँटेला',
+    4: 'एक प्रणाली से आगे स्वास्थ्य: व्यवहार, वैश्विक व्यापार आ वित्त, ग्रह, आ सार्वजनिक बातचीत',
+    5: 'स्वास्थ्य प्रौद्योगिकी के अर्थशास्त्र: नवाचार, डिजिटल देखभाल, कृत्रिम बुद्धिमत्ता, सॉफ्टवेयर, रोबोटिक्स आ डेटा'
   }
 };
 
@@ -1330,6 +1378,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['bho-001'] = PART_TAGLINE_OVERRIDES['bho-in'];
 PART_TAGLINE_OVERRIDES['bg-bg'] = PART_TAGLINE_OVERRIDES['bg-001'];
 PART_TAGLINE_OVERRIDES['ur-pk'] = PART_TAGLINE_OVERRIDES['ur-001'];
 PART_TAGLINE_OVERRIDES['fr-be'] = PART_TAGLINE_OVERRIDES['fr-001'];
