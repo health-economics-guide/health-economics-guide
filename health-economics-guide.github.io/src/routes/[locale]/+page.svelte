@@ -19,7 +19,7 @@
   const t = $derived(ui(data.locale));
   const tiles = $derived(tilesFor(data.locale));
   const hero = $derived(HERO[data.locale] ?? HERO['en-001']);
-  const translations = ROUTABLE_LOCALE_SLUGS.filter((code) => code.endsWith('-001') && code in ENDONYMS);
+  const translations = ROUTABLE_LOCALE_SLUGS.filter((code) => code.endsWith('-001') && code in ENDONYMS).sort();
 </script>
 
 <svelte:head>
