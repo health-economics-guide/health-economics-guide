@@ -103,7 +103,8 @@ export const LOCALE_LABELS: Record<string, string> = {
   'hr-001': 'Hrvatski',
   'hr-hr': 'Hrvatski - Hrvatska',
   'hu-001': 'Magyar',
-  'hu-hu': 'Magyar - Magyarország'
+  'hu-hu': 'Magyar - Magyarország',
+  'jv-001': 'Basa Jawa'
 };
 
 /**

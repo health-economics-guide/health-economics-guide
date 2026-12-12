@@ -139,7 +139,8 @@ export const LOCALES: Locale[] = [
   { slug: 'hr-001', label: localeLabel('hr-001') },
   { slug: 'hr-hr', label: localeLabel('hr-hr') },
   { slug: 'hu-001', label: localeLabel('hu-001') },
-  { slug: 'hu-hu', label: localeLabel('hu-hu') }
+  { slug: 'hu-hu', label: localeLabel('hu-hu') },
+  { slug: 'jv-001', label: localeLabel('jv-001') }
 ];
 
 /** Locale slugs only, for validating a route param against the known set. */

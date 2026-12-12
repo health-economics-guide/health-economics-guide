@@ -1193,6 +1193,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'A nyelvet a fejléc nyelvválasztójában válthatja.',
     contentsLead: '(Minden téma önállóan megáll; olvassa sorrendben egészség-gazdaságtani kurzusként, vagy ugorjon a döntésének megfelelő témára.)',
     contentsDescription: 'Az Egészség-gazdaságtani útmutató teljes tartalomjegyzéke.'
+  },
+  'jv-001': {
+    siteName: 'Pandhuan Ekonomi Kesehatan',
+    skipToContent: 'Mlumpat menyang isi',
+    home: 'Ngarep',
+    contents: 'Dhaptar isi',
+    glossary: 'Glosarium',
+    index: 'Indeks',
+    source: 'Sumber',
+    ledBy: 'Dipimpin dening',
+    part: 'Bagean',
+    chapter: 'Topik',
+    previous: 'Sadurunge',
+    next: 'Sabanjure',
+    frontMatter: 'Pambuka',
+    reference: 'Rujukan',
+    onThisPage: 'Ing kaca iki',
+    pickerTheme: 'Tampilan',
+    pickerLocale: 'Basa',
+    pickerLink: 'Pranala',
+    pickerTextSize: 'Ukuran teks',
+    pickerShare: 'Nuduhake',
+    pickerSearch: 'Telusuran',
+    pickerSearchInput: 'Telusuri ing pandhuan',
+    pickerSearchSubmit: 'Telusuri',
+    copyLabel: 'Salin',
+    copiedLabel: 'Wis disalin',
+    copyFailedLabel: 'Nyalin gagal',
+    readingIn: 'Maca ing',
+    switchLanguageHint: 'Ganti basa saka pamilih basa ing header.',
+    contentsLead: '(Saben topik bisa diwaca dhewekan; waca urut kaya kursus ekonomi kesehatan, utawa mlumpata menyang topik sing cocog karo keputusan sampeyan.)',
+    contentsDescription: 'Dhaptar isi lengkap Pandhuan Ekonomi Kesehatan.'
   }
 };
 
@@ -1507,6 +1539,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Rendszerek, szakpolitika és prioritások',
     4: 'Globális és társadalmi kérdések',
     5: 'Digitális, szoftveres és technológiai kérdések'
+  },
+  'jv-001': {
+    1: 'Dhasar',
+    2: 'Evaluasi lan Bukti',
+    3: 'Sistem, Kabijakan, lan Prioritas',
+    4: 'Masalah Global lan Masarakat',
+    5: 'Digital, Piranti Lunak, lan Teknologi'
   }
 };
 
@@ -1824,6 +1863,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'hogyan szervezik, finanszírozzák és osztják el a társadalmak az egészségügyi ellátást',
     4: 'az egészség egyetlen rendszeren túl: viselkedés, globális kereskedelem és finanszírozás, a bolygó és a közéleti vita',
     5: 'az egészségügyi technológia gazdaságtana: innováció, digitális ellátás, mesterséges intelligencia, szoftver, robotika és adatok'
+  },
+  'jv-001': {
+    1: 'kenapa kesehatan beda sacara ekonomi, lan model sing njlentrehake',
+    2: 'piranti analis: ngregani asil, mbangun model, nguji pratelan',
+    3: 'kepriye masarakat ngatur, mbiayai, lan mbagi perawatan kesehatan',
+    4: 'kesehatan ngluwihi siji sistem: tumindak, perdagangan lan pembiayaan global, planet, lan wicara umum',
+    5: 'ekonomi teknologi kesehatan: inovasi, perawatan digital, kecerdasan buatan, piranti lunak, robotika, lan data'
   }
 };
 

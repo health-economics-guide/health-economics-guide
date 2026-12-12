@@ -616,6 +616,13 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Böngésszen mind a(z) {n} téma között",
   "translations": "Fordítások: "
  },
+ "jv-001": {
+  "tagline": "Buku pandhuan praktis babagan praktik paling apik ing ekonomi kesehatan.",
+  "intro": "Pandhuan iki kanggo wong-wong sing nglakokake organisasi kesehatan lan perawatan: kepala eksekutif lan pimpinan senior, direktur digital lan transformasi, pimpinan produk lan program, profesional klinis lan perawatan, lan manajer operasional. Premise-ne: ing kesehatan, ekonomi nyedhiyakake kerangka kanggo strategi, sumber daya, keadilan, lan kapercayan umum, ora mung efisiensi.",
+  "start": "Wiwiti saka pambuka",
+  "browse": "Telusuri kabeh {n} topik",
+  "translations": "Terjemahan: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -706,5 +713,6 @@ export const ENDONYMS: Record<string, string> = {
  "hr-001": "Hrvatski",
  "hr-hr": "Hrvatski (Hrvatska)",
  "hu-001": "Magyar",
- "hu-hu": "Magyar (Magyarország)"
+ "hu-hu": "Magyar (Magyarország)",
+ "jv-001": "Basa Jawa"
 };

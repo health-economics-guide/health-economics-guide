@@ -60,6 +60,7 @@
 - [Italiano - Italia](it-it/)
 - [ja-001](ja-001/)
 - [日本語 - 日本](ja-jp/)
+- [Basa Jawa](jv-001/)
 - [ko-001](ko-001/)
 - [한국어 - 대한민국](ko-kr/)
 - [nl-001](nl-001/)
