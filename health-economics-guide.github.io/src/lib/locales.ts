@@ -160,7 +160,7 @@ export function languageName(code: string): string {
 }
 
 /** Right-to-left locale codes among the ones this site publishes. */
-export const RTL_LOCALES: ReadonlySet<string> = new Set(['ar-001', 'ur-001', 'ur-pk', 'fa-001', 'fa-ir']);
+export const RTL_LOCALES: ReadonlySet<string> = new Set(['ar-001', 'ar-dz', 'ar-eg', 'ur-001', 'ur-pk', 'fa-001', 'fa-ir']);
 
 export function localeDir(code: string): 'ltr' | 'rtl' {
   return RTL_LOCALES.has(canonicalLocale(code)) ? 'rtl' : 'ltr';
