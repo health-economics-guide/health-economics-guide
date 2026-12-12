@@ -49,6 +49,8 @@
 - [hi-in](hi-in/)
 - [Hrvatski](hr-001/)
 - [Hrvatski - Hrvatska](hr-hr/)
+- [Magyar](hu-001/)
+- [Magyar - Magyarország](hu-hu/)
 - [Bahasa Indonesia](id-001/)
 - [id-id](id-id/)
 - [id-my](id-my/)

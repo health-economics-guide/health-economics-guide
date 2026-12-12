@@ -1161,6 +1161,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Promijenite jezik putem izbornika u zaglavlju.',
     contentsLead: '(Svaka tema stoji samostalno; čitajte redom kao tečaj zdravstvene ekonomike ili skočite na temu koja odgovara vašoj odluci.)',
     contentsDescription: 'Cjelovit sadržaj Vodiča kroz zdravstvenu ekonomiku.'
+  },
+  'hu-001': {
+    siteName: 'Egészség-gazdaságtani útmutató',
+    skipToContent: 'Ugrás a tartalomhoz',
+    home: 'Főoldal',
+    contents: 'Tartalomjegyzék',
+    glossary: 'Szószedet',
+    index: 'Tárgymutató',
+    source: 'Forrás',
+    ledBy: 'Vezeti',
+    part: 'Rész',
+    chapter: 'Téma',
+    previous: 'Előző',
+    next: 'Következő',
+    frontMatter: 'Előszó',
+    reference: 'Irodalom',
+    onThisPage: 'Ezen az oldalon',
+    pickerTheme: 'Megjelenés',
+    pickerLocale: 'Nyelv',
+    pickerLink: 'Hivatkozások',
+    pickerTextSize: 'Szövegméret',
+    pickerShare: 'Megosztás',
+    pickerSearch: 'Keresés',
+    pickerSearchInput: 'Keresés az útmutatóban',
+    pickerSearchSubmit: 'Keresés',
+    copyLabel: 'Másolás',
+    copiedLabel: 'Másolva',
+    copyFailedLabel: 'A másolás nem sikerült',
+    readingIn: 'Olvasási nyelv:',
+    switchLanguageHint: 'A nyelvet a fejléc nyelvválasztójában válthatja.',
+    contentsLead: '(Minden téma önállóan megáll; olvassa sorrendben egészség-gazdaságtani kurzusként, vagy ugorjon a döntésének megfelelő témára.)',
+    contentsDescription: 'Az Egészség-gazdaságtani útmutató teljes tartalomjegyzéke.'
   }
 };
 
@@ -1198,6 +1230,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['hu-hu'] = OVERRIDES['hu-001'];
 OVERRIDES['hr-hr'] = OVERRIDES['hr-001'];
 OVERRIDES['ha-ng'] = OVERRIDES['ha-001'];
 OVERRIDES['gu-in'] = OVERRIDES['gu-001'];
@@ -1467,6 +1500,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Sustavi, politika i prioriteti',
     4: 'Globalna i društvena pitanja',
     5: 'Digitalno, softversko i tehnološko'
+  },
+  'hu-001': {
+    1: 'Alapok',
+    2: 'Értékelés és bizonyítékok',
+    3: 'Rendszerek, szakpolitika és prioritások',
+    4: 'Globális és társadalmi kérdések',
+    5: 'Digitális, szoftveres és technológiai kérdések'
   }
 };
 
@@ -1503,6 +1543,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['hu-hu'] = PART_TITLE_OVERRIDES['hu-001'];
 PART_TITLE_OVERRIDES['hr-hr'] = PART_TITLE_OVERRIDES['hr-001'];
 PART_TITLE_OVERRIDES['ha-ng'] = PART_TITLE_OVERRIDES['ha-001'];
 PART_TITLE_OVERRIDES['gu-in'] = PART_TITLE_OVERRIDES['gu-001'];
@@ -1776,6 +1817,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'kako društva organiziraju, financiraju i dijele zdravstvenu skrb',
     4: 'zdravlje izvan jednog sustava: ponašanje, globalna trgovina i financiranje, planet i javna rasprava',
     5: 'ekonomika zdravstvene tehnologije: inovacije, digitalna skrb, umjetna inteligencija, softver, robotika i podaci'
+  },
+  'hu-001': {
+    1: 'miért gazdaságilag más az egészség, és az azt magyarázó modellek',
+    2: 'az elemző eszköztára: az eredmények értékelése, modellépítés, állítások tesztelése',
+    3: 'hogyan szervezik, finanszírozzák és osztják el a társadalmak az egészségügyi ellátást',
+    4: 'az egészség egyetlen rendszeren túl: viselkedés, globális kereskedelem és finanszírozás, a bolygó és a közéleti vita',
+    5: 'az egészségügyi technológia gazdaságtana: innováció, digitális ellátás, mesterséges intelligencia, szoftver, robotika és adatok'
   }
 };
 
@@ -1812,6 +1860,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['hu-hu'] = PART_TAGLINE_OVERRIDES['hu-001'];
 PART_TAGLINE_OVERRIDES['hr-hr'] = PART_TAGLINE_OVERRIDES['hr-001'];
 PART_TAGLINE_OVERRIDES['ha-ng'] = PART_TAGLINE_OVERRIDES['ha-001'];
 PART_TAGLINE_OVERRIDES['gu-in'] = PART_TAGLINE_OVERRIDES['gu-001'];

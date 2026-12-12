@@ -602,6 +602,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Pregledajte svih {n} tema",
   "translations": "Prijevodi: "
  },
+ "hu-001": {
+  "tagline": "Gyakorlati kézikönyv az egészség-gazdaságtan legjobb gyakorlataihoz.",
+  "intro": "Ez az útmutató az egészségügyi és ellátó szervezeteket vezetőknek szól: vezérigazgatóknak és felsővezetőknek, a digitalizáció és átalakulás igazgatóinak, termék- és programvezetőknek, klinikusoknak és ellátási szakembereknek, valamint operatív vezetőknek. Kiindulópontja: az egészségügyben a gazdaságtan nem pusztán a hatékonyságról szól, hanem keretet ad a stratégiához, az erőforrás-elosztáshoz, a méltányossághoz és a közbizalomhoz.",
+  "start": "Kezdje az előszóval",
+  "browse": "Böngésszen mind a(z) {n} téma között",
+  "translations": "Fordítások: "
+ },
+ "hu-hu": {
+  "tagline": "Gyakorlati kézikönyv az egészség-gazdaságtan legjobb gyakorlataihoz.",
+  "intro": "Ez az útmutató az egészségügyi és ellátó szervezeteket vezetőknek szól: vezérigazgatóknak és felsővezetőknek, a digitalizáció és átalakulás igazgatóinak, termék- és programvezetőknek, klinikusoknak és ellátási szakembereknek, valamint operatív vezetőknek. Kiindulópontja: az egészségügyben a gazdaságtan nem pusztán a hatékonyságról szól, hanem keretet ad a stratégiához, az erőforrás-elosztáshoz, a méltányossághoz és a közbizalomhoz.",
+  "start": "Kezdje az előszóval",
+  "browse": "Böngésszen mind a(z) {n} téma között",
+  "translations": "Fordítások: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -690,5 +704,7 @@ export const ENDONYMS: Record<string, string> = {
  "ha-001": "Hausa",
  "ha-ng": "Hausa (Najeriya)",
  "hr-001": "Hrvatski",
- "hr-hr": "Hrvatski (Hrvatska)"
+ "hr-hr": "Hrvatski (Hrvatska)",
+ "hu-001": "Magyar",
+ "hu-hu": "Magyar (Magyarország)"
 };
