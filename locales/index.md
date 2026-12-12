@@ -47,6 +47,8 @@
 - [Hausa - Najeriya](ha-ng/)
 - [हिन्दी](hi-001/)
 - [hi-in](hi-in/)
+- [Hrvatski](hr-001/)
+- [Hrvatski - Hrvatska](hr-hr/)
 - [Bahasa Indonesia](id-001/)
 - [id-id](id-id/)
 - [id-my](id-my/)

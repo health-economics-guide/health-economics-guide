@@ -87,6 +87,8 @@ test_locales() {
         gu-in \
         ha-001 \
         ha-ng \
+        hr-001 \
+        hr-hr \
         vi-001
     do
         echo "$x"

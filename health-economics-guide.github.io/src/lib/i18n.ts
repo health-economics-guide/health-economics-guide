@@ -1129,6 +1129,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Canja harshe daga mai zaɓi a saman shafi.',
     contentsLead: 'Kowane batu yana tsaye da kansa. Karanta su cikin tsari a matsayin kwas na tattalin arzikin lafiya, ko ku tafi kai tsaye zuwa batun da ya dace da shawararku.',
     contentsDescription: 'Cikakken jerin abubuwan ciki na Jagorar Tattalin Arzikin Lafiya.'
+  },
+  'hr-001': {
+    siteName: 'Vodič kroz zdravstvenu ekonomiku',
+    skipToContent: 'Preskoči na sadržaj',
+    home: 'Početna',
+    contents: 'Sadržaj',
+    glossary: 'Pojmovnik',
+    index: 'Kazalo',
+    source: 'Izvor',
+    ledBy: 'Vodi',
+    part: 'Dio',
+    chapter: 'Tema',
+    previous: 'Prethodno',
+    next: 'Sljedeće',
+    frontMatter: 'Uvod',
+    reference: 'Literatura',
+    onThisPage: 'Na ovoj stranici',
+    pickerTheme: 'Tema izgleda',
+    pickerLocale: 'Jezik',
+    pickerLink: 'Poveznice',
+    pickerTextSize: 'Veličina teksta',
+    pickerShare: 'Podijeli',
+    pickerSearch: 'Traži',
+    pickerSearchInput: 'Pretraži ovaj vodič',
+    pickerSearchSubmit: 'Traži',
+    copyLabel: 'Kopiraj',
+    copiedLabel: 'Kopirano',
+    copyFailedLabel: 'Kopiranje nije uspjelo',
+    readingIn: 'Čitate na jeziku:',
+    switchLanguageHint: 'Promijenite jezik putem izbornika u zaglavlju.',
+    contentsLead: '(Svaka tema stoji samostalno; čitajte redom kao tečaj zdravstvene ekonomike ili skočite na temu koja odgovara vašoj odluci.)',
+    contentsDescription: 'Cjelovit sadržaj Vodiča kroz zdravstvenu ekonomiku.'
   }
 };
 
@@ -1166,6 +1198,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['hr-hr'] = OVERRIDES['hr-001'];
 OVERRIDES['ha-ng'] = OVERRIDES['ha-001'];
 OVERRIDES['gu-in'] = OVERRIDES['gu-001'];
 OVERRIDES['ga-ie'] = OVERRIDES['ga-001'];
@@ -1427,6 +1460,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Tsare-tsare, Manufofi da Fifiko',
     4: 'Al\'amuran Duniya da na Al\'umma',
     5: 'Dijital, Software, da Fasaha'
+  },
+  'hr-001': {
+    1: 'Temelji',
+    2: 'Vrednovanje i dokazi',
+    3: 'Sustavi, politika i prioriteti',
+    4: 'Globalna i društvena pitanja',
+    5: 'Digitalno, softversko i tehnološko'
   }
 };
 
@@ -1463,6 +1503,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['hr-hr'] = PART_TITLE_OVERRIDES['hr-001'];
 PART_TITLE_OVERRIDES['ha-ng'] = PART_TITLE_OVERRIDES['ha-001'];
 PART_TITLE_OVERRIDES['gu-in'] = PART_TITLE_OVERRIDES['gu-001'];
 PART_TITLE_OVERRIDES['ga-ie'] = PART_TITLE_OVERRIDES['ga-001'];
@@ -1728,6 +1769,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'yadda al\'ummomi ke tsara, ba da kuɗi, da raba kiwon lafiya',
     4: 'lafiya fiye da tsari ɗaya: ɗabi\'a, kasuwancin duniya da kuɗi, duniyar halitta, da tattaunawar jama\'a',
     5: 'tattalin arzikin fasahar lafiya: ƙirƙira, kulawa ta dijital, fasahar wucin gadi, software, robotics, da bayanai'
+  },
+  'hr-001': {
+    1: 'zašto je zdravlje ekonomski drukčije i modeli koji to objašnjavaju',
+    2: 'analitičarov alat: vrednovanje ishoda, izgradnja modela, provjera tvrdnji',
+    3: 'kako društva organiziraju, financiraju i dijele zdravstvenu skrb',
+    4: 'zdravlje izvan jednog sustava: ponašanje, globalna trgovina i financiranje, planet i javna rasprava',
+    5: 'ekonomika zdravstvene tehnologije: inovacije, digitalna skrb, umjetna inteligencija, softver, robotika i podaci'
   }
 };
 
@@ -1764,6 +1812,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['hr-hr'] = PART_TAGLINE_OVERRIDES['hr-001'];
 PART_TAGLINE_OVERRIDES['ha-ng'] = PART_TAGLINE_OVERRIDES['ha-001'];
 PART_TAGLINE_OVERRIDES['gu-in'] = PART_TAGLINE_OVERRIDES['gu-001'];
 PART_TAGLINE_OVERRIDES['ga-ie'] = PART_TAGLINE_OVERRIDES['ga-001'];

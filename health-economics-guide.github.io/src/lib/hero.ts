@@ -588,6 +588,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "Duba dukan batutuwa {n}",
   "translations": "Fassarori: "
  },
+ "hr-001": {
+  "tagline": "Praktičan priručnik najboljih praksi za zdravstvenu ekonomiku.",
+  "intro": "Ovaj vodič namijenjen je ljudima koji vode zdravstvene organizacije i organizacije za skrb: glavnim direktorima i višem rukovodstvu, ravnateljima za digitalizaciju i transformaciju, voditeljima proizvoda i programa, kliničarima i stručnjacima za skrb te operativnim menadžerima. Njegova je polazišna tvrdnja: u zdravstvu ekonomika pruža okvire za strategiju, raspodjelu sredstava, pravednost i javno povjerenje, a ne samo za učinkovitost.",
+  "start": "Počnite s predgovorom",
+  "browse": "Pregledajte svih {n} tema",
+  "translations": "Prijevodi: "
+ },
+ "hr-hr": {
+  "tagline": "Praktičan priručnik najboljih praksi za zdravstvenu ekonomiku.",
+  "intro": "Ovaj vodič namijenjen je ljudima koji vode zdravstvene organizacije i organizacije za skrb: glavnim direktorima i višem rukovodstvu, ravnateljima za digitalizaciju i transformaciju, voditeljima proizvoda i programa, kliničarima i stručnjacima za skrb te operativnim menadžerima. Njegova je polazišna tvrdnja: u zdravstvu ekonomika pruža okvire za strategiju, raspodjelu sredstava, pravednost i javno povjerenje, a ne samo za učinkovitost.",
+  "start": "Počnite s predgovorom",
+  "browse": "Pregledajte svih {n} tema",
+  "translations": "Prijevodi: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -674,5 +688,7 @@ export const ENDONYMS: Record<string, string> = {
  "gu-001": "ગુજરાતી",
  "gu-in": "ગુજરાતી (ભારત)",
  "ha-001": "Hausa",
- "ha-ng": "Hausa (Najeriya)"
+ "ha-ng": "Hausa (Najeriya)",
+ "hr-001": "Hrvatski",
+ "hr-hr": "Hrvatski (Hrvatska)"
 };

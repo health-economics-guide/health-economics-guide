@@ -103,6 +103,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | ga-001, ga-ie | topaicí (Topaic) |
   | gu-001, gu-in | વિષયો (વિષય) |
   | ha-001, ha-ng | Batutuwa (Batu) |
+  | hr-001, hr-hr | Teme (Tema) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the
