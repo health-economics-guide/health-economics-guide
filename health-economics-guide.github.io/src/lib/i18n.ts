@@ -1225,6 +1225,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'Ganti basa saka pamilih basa ing header.',
     contentsLead: '(Saben topik bisa diwaca dhewekan; waca urut kaya kursus ekonomi kesehatan, utawa mlumpata menyang topik sing cocog karo keputusan sampeyan.)',
     contentsDescription: 'Dhaptar isi lengkap Pandhuan Ekonomi Kesehatan.'
+  },
+  'kn-001': {
+    siteName: 'ಆರೋಗ್ಯ ಅರ್ಥಶಾಸ್ತ್ರ ಮಾರ್ಗದರ್ಶಿ',
+    skipToContent: 'ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ',
+    home: 'ಮುಖಪುಟ',
+    contents: 'ವಿಷಯಸೂಚಿ',
+    glossary: 'ಪದಕೋಶ',
+    index: 'ಸೂಚ್ಯಂಕ',
+    source: 'ಮೂಲ',
+    ledBy: 'ನೇತೃತ್ವ:',
+    part: 'ಭಾಗ',
+    chapter: 'ವಿಷಯ',
+    previous: 'ಹಿಂದಿನದು',
+    next: 'ಮುಂದಿನದು',
+    frontMatter: 'ಮುನ್ನುಡಿ',
+    reference: 'ಉಲ್ಲೇಖಗಳು',
+    onThisPage: 'ಈ ಪುಟದಲ್ಲಿ',
+    pickerTheme: 'ಥೀಮ್',
+    pickerLocale: 'ಭಾಷೆ',
+    pickerLink: 'ಲಿಂಕ್‌ಗಳು',
+    pickerTextSize: 'ಅಕ್ಷರ ಗಾತ್ರ',
+    pickerShare: 'ಹಂಚಿಕೊಳ್ಳಿ',
+    pickerSearch: 'ಈ ಸೈಟ್‌ನಲ್ಲಿ ಹುಡುಕಿ',
+    pickerSearchInput: 'ಹುಡುಕಾಟ ಪದ',
+    pickerSearchSubmit: 'ಹುಡುಕಿ',
+    copyLabel: 'ಲಿಂಕ್ ನಕಲಿಸಿ',
+    copiedLabel: 'ನಕಲಿಸಲಾಗಿದೆ!',
+    copyFailedLabel: 'ನಕಲು ವಿಫಲವಾಗಿದೆ — ವಿಳಾಸವನ್ನು ಬ್ರೌಸರ್‌ನ ವಿಳಾಸ ಪಟ್ಟಿಯಿಂದ ನಕಲಿಸಿ',
+    readingIn: 'ಓದುವ ಭಾಷೆ:',
+    switchLanguageHint: 'ಮೇಲಿನ ಪಟ್ಟಿಯಿಂದ ಭಾಷೆ ಬದಲಿಸಿ.',
+    contentsLead: 'ಪ್ರತಿ ವಿಷಯವೂ ಸ್ವತಂತ್ರ. ಅವುಗಳನ್ನು ಆರೋಗ್ಯ ಅರ್ಥಶಾಸ್ತ್ರದ ಪಠ್ಯಕ್ರಮವಾಗಿ ಕ್ರಮವಾಗಿ ಓದಿ, ಅಥವಾ ನಿಮ್ಮ ನಿರ್ಧಾರಕ್ಕೆ ಹೊಂದುವ ವಿಷಯಕ್ಕೆ ನೇರವಾಗಿ ಹೋಗಿ.',
+    contentsDescription: 'ಆರೋಗ್ಯ ಅರ್ಥಶಾಸ್ತ್ರ ಮಾರ್ಗದರ್ಶಿಯ ಸಂಪೂರ್ಣ ವಿಷಯಸೂಚಿ.'
   }
 };
 
@@ -1262,6 +1294,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['kn-in'] = OVERRIDES['kn-001'];
 OVERRIDES['hu-hu'] = OVERRIDES['hu-001'];
 OVERRIDES['hr-hr'] = OVERRIDES['hr-001'];
 OVERRIDES['ha-ng'] = OVERRIDES['ha-001'];
@@ -1546,6 +1579,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'Sistem, Kabijakan, lan Prioritas',
     4: 'Masalah Global lan Masarakat',
     5: 'Digital, Piranti Lunak, lan Teknologi'
+  },
+  'kn-001': {
+    1: 'ಅಡಿಪಾಯಗಳು',
+    2: 'ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಪುರಾವೆ',
+    3: 'ವ್ಯವಸ್ಥೆಗಳು, ನೀತಿ ಮತ್ತು ಆದ್ಯತೆಗಳು',
+    4: 'ಜಾಗತಿಕ ಮತ್ತು ಸಾಮಾಜಿಕ ವಿಷಯಗಳು',
+    5: 'ಡಿಜಿಟಲ್, ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ'
   }
 };
 
@@ -1582,6 +1622,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['kn-in'] = PART_TITLE_OVERRIDES['kn-001'];
 PART_TITLE_OVERRIDES['hu-hu'] = PART_TITLE_OVERRIDES['hu-001'];
 PART_TITLE_OVERRIDES['hr-hr'] = PART_TITLE_OVERRIDES['hr-001'];
 PART_TITLE_OVERRIDES['ha-ng'] = PART_TITLE_OVERRIDES['ha-001'];
@@ -1870,6 +1911,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'kepriye masarakat ngatur, mbiayai, lan mbagi perawatan kesehatan',
     4: 'kesehatan ngluwihi siji sistem: tumindak, perdagangan lan pembiayaan global, planet, lan wicara umum',
     5: 'ekonomi teknologi kesehatan: inovasi, perawatan digital, kecerdasan buatan, piranti lunak, robotika, lan data'
+  },
+  'kn-001': {
+    1: 'ಆರೋಗ್ಯ ಆರ್ಥಿಕವಾಗಿ ಏಕೆ ಭಿನ್ನ, ಮತ್ತು ಅದನ್ನು ವಿವರಿಸುವ ಮಾದರಿಗಳು',
+    2: 'ವಿಶ್ಲೇಷಕರ ಉಪಕರಣ ಪೆಟ್ಟಿಗೆ: ಫಲಿತಾಂಶಗಳಿಗೆ ಮೌಲ್ಯ ಕಟ್ಟುವುದು, ಮಾದರಿ ರಚನೆ, ಹೇಳಿಕೆಗಳ ಪರೀಕ್ಷೆ',
+    3: 'ಸಮಾಜಗಳು ಆರೋಗ್ಯಸೇವೆಯನ್ನು ಹೇಗೆ ಸಂಘಟಿಸುತ್ತವೆ, ಹಣ ನೀಡುತ್ತವೆ ಮತ್ತು ಹಂಚುತ್ತವೆ',
+    4: 'ಒಂದು ವ್ಯವಸ್ಥೆಯಾಚೆಗಿನ ಆರೋಗ್ಯ: ವರ್ತನೆ, ಜಾಗತಿಕ ವ್ಯಾಪಾರ ಮತ್ತು ಹಣಕಾಸು, ಗ್ರಹ, ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸಂವಾದ',
+    5: 'ಆರೋಗ್ಯ ತಂತ್ರಜ್ಞಾನದ ಅರ್ಥಶಾಸ್ತ್ರ: ನಾವೀನ್ಯತೆ, ಡಿಜಿಟಲ್ ಆರೈಕೆ, ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ, ಸಾಫ್ಟ್‌ವೇರ್, ರೋಬೋಟಿಕ್ಸ್ ಮತ್ತು ದತ್ತಾಂಶ'
   }
 };
 
@@ -1906,6 +1954,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['kn-in'] = PART_TAGLINE_OVERRIDES['kn-001'];
 PART_TAGLINE_OVERRIDES['hu-hu'] = PART_TAGLINE_OVERRIDES['hu-001'];
 PART_TAGLINE_OVERRIDES['hr-hr'] = PART_TAGLINE_OVERRIDES['hr-001'];
 PART_TAGLINE_OVERRIDES['ha-ng'] = PART_TAGLINE_OVERRIDES['ha-001'];

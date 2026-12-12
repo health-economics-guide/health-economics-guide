@@ -92,6 +92,8 @@ test_locales() {
         hu-001 \
         hu-hu \
         jv-001 \
+        kn-001 \
+        kn-in \
         vi-001
     do
         echo "$x"

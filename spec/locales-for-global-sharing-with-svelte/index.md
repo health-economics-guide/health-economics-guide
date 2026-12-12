@@ -106,6 +106,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | hr-001, hr-hr | Teme (Tema) |
   | hu-001, hu-hu | Témák (Téma) |
   | jv-001 | Topik (Topik) |
+  | kn-001, kn-in | ವಿಷಯಗಳು (ವಿಷಯ) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the
