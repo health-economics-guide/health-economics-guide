@@ -102,6 +102,7 @@ Each locale is `locales/<code>/` in the book repo, containing:
   | fi-001, fi-fi | aiheet (Aihe) |
   | ga-001, ga-ie | topaicí (Topaic) |
   | gu-001, gu-in | વિષયો (વિષય) |
+  | ha-001, ha-ng | Batutuwa (Batu) |
   | zh-001, zh-cn | 主题 |
 
   The site finds the directory by its numbered `NN-NN-<slug>` children, so the

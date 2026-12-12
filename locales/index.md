@@ -43,6 +43,8 @@
 - [Gaeilge - Éire](ga-ie/)
 - [ગુજરાતી](gu-001/)
 - [ગુજરાતી - ભારત](gu-in/)
+- [Hausa](ha-001/)
+- [Hausa - Najeriya](ha-ng/)
 - [हिन्दी](hi-001/)
 - [hi-in](hi-in/)
 - [Bahasa Indonesia](id-001/)

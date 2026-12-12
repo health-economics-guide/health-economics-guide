@@ -574,6 +574,20 @@ export const HERO: Record<string, Record<string, string>> = {
   "browse": "બધા {n} વિષયો જુઓ",
   "translations": "અનુવાદો: "
  },
+ "ha-001": {
+  "tagline": "Jagora mai amfani na mafi kyawun ayyuka a tattalin arzikin lafiya.",
+  "intro": "Wannan jagora ta ga mutanen da ke gudanar da ƙungiyoyin lafiya da kulawa: shugabannin zartarwa da manyan shugabanni, daraktocin dijital da sauyi, shugabannin samfur da shirye-shirye, ƙwararrun asibiti da kulawa, da manajojin aiki. Ginshikinta: a lafiya, tattalin arziki yana ba da tsare-tsare don dabara, rarraba albarkatu, adalci, da amanar jama'a, ba kawai inganci ba.",
+  "start": "Fara da gabatarwa",
+  "browse": "Duba dukan batutuwa {n}",
+  "translations": "Fassarori: "
+ },
+ "ha-ng": {
+  "tagline": "Jagora mai amfani na mafi kyawun ayyuka a tattalin arzikin lafiya.",
+  "intro": "Wannan jagora ta ga mutanen da ke gudanar da ƙungiyoyin lafiya da kulawa: shugabannin zartarwa da manyan shugabanni, daraktocin dijital da sauyi, shugabannin samfur da shirye-shirye, ƙwararrun asibiti da kulawa, da manajojin aiki. Ginshikinta: a lafiya, tattalin arziki yana ba da tsare-tsare don dabara, rarraba albarkatu, adalci, da amanar jama'a, ba kawai inganci ba.",
+  "start": "Fara da gabatarwa",
+  "browse": "Duba dukan batutuwa {n}",
+  "translations": "Fassarori: "
+ },
 };
 
 export const ENDONYMS: Record<string, string> = {
@@ -658,5 +672,7 @@ export const ENDONYMS: Record<string, string> = {
  "ga-001": "Gaeilge",
  "ga-ie": "Gaeilge (Éire)",
  "gu-001": "ગુજરાતી",
- "gu-in": "ગુજરાતી (ભારત)"
+ "gu-in": "ગુજરાતી (ભારત)",
+ "ha-001": "Hausa",
+ "ha-ng": "Hausa (Najeriya)"
 };

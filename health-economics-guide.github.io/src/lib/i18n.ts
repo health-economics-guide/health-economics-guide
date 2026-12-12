@@ -1097,6 +1097,38 @@ const OVERRIDES: Record<string, Partial<Ui>> = {
     switchLanguageHint: 'ઉપરના બારમાંથી ભાષા બદલો.',
     contentsLead: 'દરેક વિષય સ્વતંત્ર છે. તેમને આરોગ્ય અર્થશાસ્ત્રના અભ્યાસક્રમ તરીકે ક્રમમાં વાંચો, અથવા સીધા તમારા નિર્ણયને અનુરૂપ વિષય પર જાઓ.',
     contentsDescription: 'આરોગ્ય અર્થશાસ્ત્ર માર્ગદર્શિકાની સંપૂર્ણ અનુક્રમણિકા.'
+  },
+  'ha-001': {
+    siteName: 'Jagorar Tattalin Arzikin Lafiya',
+    skipToContent: 'Tsallake zuwa abun ciki',
+    home: 'Gida',
+    contents: 'Abubuwan ciki',
+    glossary: 'Ƙamus',
+    index: 'Fihirisa',
+    source: 'Tushe',
+    ledBy: 'Jagoranci daga',
+    part: 'Sashe',
+    chapter: 'Batu',
+    previous: 'Na baya',
+    next: 'Na gaba',
+    frontMatter: 'Gabatarwa',
+    reference: 'Nassoshi',
+    onThisPage: 'A wannan shafi',
+    pickerTheme: 'Jigo',
+    pickerLocale: 'Harshe',
+    pickerLink: 'Hanyoyin haɗi',
+    pickerTextSize: 'Girman rubutu',
+    pickerShare: 'Raba',
+    pickerSearch: 'Bincika',
+    pickerSearchInput: 'Bincika a wannan jagora',
+    pickerSearchSubmit: 'Bincika',
+    copyLabel: 'Kwafa',
+    copiedLabel: 'An kwafa',
+    copyFailedLabel: 'Kwafa ya gaza',
+    readingIn: 'Ana karatu cikin',
+    switchLanguageHint: 'Canja harshe daga mai zaɓi a saman shafi.',
+    contentsLead: 'Kowane batu yana tsaye da kansa. Karanta su cikin tsari a matsayin kwas na tattalin arzikin lafiya, ko ku tafi kai tsaye zuwa batun da ya dace da shawararku.',
+    contentsDescription: 'Cikakken jerin abubuwan ciki na Jagorar Tattalin Arzikin Lafiya.'
   }
 };
 
@@ -1134,6 +1166,7 @@ OVERRIDES['zh-th'] = OVERRIDES['zh-cn'];
 OVERRIDES['hi-np'] = OVERRIDES['hi-in'];
 OVERRIDES['cy-ar'] = OVERRIDES['cy-gb'];
 OVERRIDES['de-at'] = OVERRIDES['de-de'];
+OVERRIDES['ha-ng'] = OVERRIDES['ha-001'];
 OVERRIDES['gu-in'] = OVERRIDES['gu-001'];
 OVERRIDES['ga-ie'] = OVERRIDES['ga-001'];
 OVERRIDES['fi-fi'] = OVERRIDES['fi-001'];
@@ -1387,6 +1420,13 @@ const PART_TITLE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'પ્રણાલીઓ, નીતિ અને અગ્રતાઓ',
     4: 'વૈશ્વિક અને સામાજિક મુદ્દાઓ',
     5: 'ડિજિટલ, સૉફ્ટવેર અને ટેકનોલોજી'
+  },
+  'ha-001': {
+    1: 'Tushe',
+    2: 'Kimantawa da Shaida',
+    3: 'Tsare-tsare, Manufofi da Fifiko',
+    4: 'Al\'amuran Duniya da na Al\'umma',
+    5: 'Dijital, Software, da Fasaha'
   }
 };
 
@@ -1423,6 +1463,7 @@ PART_TITLE_OVERRIDES['zh-th'] = PART_TITLE_OVERRIDES['zh-cn'];
 PART_TITLE_OVERRIDES['hi-np'] = PART_TITLE_OVERRIDES['hi-in'];
 PART_TITLE_OVERRIDES['cy-ar'] = PART_TITLE_OVERRIDES['cy-gb'];
 PART_TITLE_OVERRIDES['de-at'] = PART_TITLE_OVERRIDES['de-de'];
+PART_TITLE_OVERRIDES['ha-ng'] = PART_TITLE_OVERRIDES['ha-001'];
 PART_TITLE_OVERRIDES['gu-in'] = PART_TITLE_OVERRIDES['gu-001'];
 PART_TITLE_OVERRIDES['ga-ie'] = PART_TITLE_OVERRIDES['ga-001'];
 PART_TITLE_OVERRIDES['fi-fi'] = PART_TITLE_OVERRIDES['fi-001'];
@@ -1680,6 +1721,13 @@ const PART_TAGLINE_OVERRIDES: Record<string, Record<number, string>> = {
     3: 'સમાજો આરોગ્યસંભાળ કેવી રીતે ગોઠવે, ભંડોળ આપે અને વહેંચે છે',
     4: 'એક પ્રણાલીથી આગળ આરોગ્ય: વર્તણૂક, વૈશ્વિક વેપાર અને ભંડોળ, ગ્રહ, અને જાહેર સંવાદ',
     5: 'આરોગ્ય ટેકનોલોજીનું અર્થશાસ્ત્ર: નવીનતા, ડિજિટલ સંભાળ, કૃત્રિમ બુદ્ધિ, સૉફ્ટવેર, રોબોટિક્સ અને ડેટા'
+  },
+  'ha-001': {
+    1: 'dalilin da ya sa lafiya ta bambanta a tattalin arziki, da samfuran da ke bayyana ta',
+    2: 'kayan aikin mai nazari: ƙima sakamako, gina samfura, gwada iƙirari',
+    3: 'yadda al\'ummomi ke tsara, ba da kuɗi, da raba kiwon lafiya',
+    4: 'lafiya fiye da tsari ɗaya: ɗabi\'a, kasuwancin duniya da kuɗi, duniyar halitta, da tattaunawar jama\'a',
+    5: 'tattalin arzikin fasahar lafiya: ƙirƙira, kulawa ta dijital, fasahar wucin gadi, software, robotics, da bayanai'
   }
 };
 
@@ -1716,6 +1764,7 @@ PART_TAGLINE_OVERRIDES['zh-th'] = PART_TAGLINE_OVERRIDES['zh-cn'];
 PART_TAGLINE_OVERRIDES['hi-np'] = PART_TAGLINE_OVERRIDES['hi-in'];
 PART_TAGLINE_OVERRIDES['cy-ar'] = PART_TAGLINE_OVERRIDES['cy-gb'];
 PART_TAGLINE_OVERRIDES['de-at'] = PART_TAGLINE_OVERRIDES['de-de'];
+PART_TAGLINE_OVERRIDES['ha-ng'] = PART_TAGLINE_OVERRIDES['ha-001'];
 PART_TAGLINE_OVERRIDES['gu-in'] = PART_TAGLINE_OVERRIDES['gu-001'];
 PART_TAGLINE_OVERRIDES['ga-ie'] = PART_TAGLINE_OVERRIDES['ga-001'];
 PART_TAGLINE_OVERRIDES['fi-fi'] = PART_TAGLINE_OVERRIDES['fi-001'];
