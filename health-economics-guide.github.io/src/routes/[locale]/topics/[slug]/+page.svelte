@@ -66,9 +66,8 @@
     <ContentsNav label={t.onThisPage} class="page-toc">
       <h2 class="page-toc-heading">{t.onThisPage}</h2>
       {#each sections as section (section.id)}
-        <ContentsLink class="page-toc-item">
-          <a href="#{section.id}">{section.text}</a>
-        </ContentsLink>
+        <!-- ContentsLink is itself the <a>; a link nested in it breaks hydration. -->
+        <ContentsLink class="page-toc-item" href="#{section.id}">{section.text}</ContentsLink>
       {/each}
     </ContentsNav>
   {/if}

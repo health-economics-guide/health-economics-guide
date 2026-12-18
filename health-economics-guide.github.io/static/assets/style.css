@@ -472,18 +472,13 @@ body {
 }
 
 .contents-link.page-toc-item {
-    color: inherit;
-    text-decoration: none;
-}
-
-.page-toc-item a {
     display: block;
     padding: 0.15rem 0;
     color: var(--lily-text);
     text-decoration: none;
 }
 
-.page-toc-item a:hover {
+.contents-link.page-toc-item:hover {
     color: var(--color-primary);
     text-decoration: underline;
     text-underline-offset: 0.2em;
