@@ -108,9 +108,9 @@
     goto(target).catch(() => goto(`/${newLocale}/contents/`));
   }
 
-  // Every theme slug title-cases to a readable label on its own (see
-  // ThemePicker's default labelFor) except the UK/US government and NHS
-  // ones, which read as a wall of words without a shorthand.
+  // PickerBar labels its default themes itself. These are the site's own
+  // shorter names for the UK/US government and NHS themes; they win over the
+  // PickerBar's, and the list below is sorted by them.
   const THEME_LABELS: Record<string, string> = {
     'united-kingdom-government-digital-service': 'UK Government',
     'united-kingdom-national-health-service-england-for-patients': 'NHS England',
@@ -122,8 +122,35 @@
     'united-kingdom-national-health-service-wales-for-patients': 'NHS Wales',
     'united-kingdom-national-health-service-wales-for-practitioners':
       'NHS Wales (Practitioners)',
-    'united-states-web-design-system': 'US Web Design System'
+    'united-kingdom-national-health-service-wales-dhcw-design-system': 'NHS Wales DHCW Light',
+    'united-kingdom-national-health-service-wales-dhcw-design-system-dark': 'NHS Wales DHCW Dark',
+    'united-states-web-design-system': 'US Web Design System',
+    'united-arab-emirates-aegov-design-system': 'United Arab Emirates AEGOV Design System'
   };
+
+  // Themes that @lilydesignsystem/themes ships but the PickerBar's own default
+  // list does not have yet. Duplicates are dropped below, so an entry does no
+  // harm once the PickerBar catches up.
+  const NEWER_THEMES = [
+    'argentina-poncho',
+    'australia-health-design-system',
+    'australia-new-south-wales-design-system',
+    'australia-queensland-government-design-system',
+    'italy-designers-italia',
+    'united-arab-emirates-aegov-design-system',
+    'united-nations'
+  ];
+
+  // Alphabetical by the name shown, with the UK and US themes after all the others, as
+  // spec/lily-design-system-svelte-with-picker-bar/index.md asks. The picker
+  // would otherwise sort every theme into one list by label, so `sortThemes`
+  // is turned off below.
+  const isUkOrUsTheme = (slug: string) => /^united-(kingdom|states)-/.test(slug);
+  const themeName = (slug: string) => THEME_LABELS[slug] ?? slug;
+  const THEMES = [...new Set([...DEFAULT_THEMES, ...NEWER_THEMES])].sort(
+    (a, b) => Number(isUkOrUsTheme(a)) - Number(isUkOrUsTheme(b)) ||
+      themeName(a).localeCompare(themeName(b), 'en')
+  );
 
   // "Contents" follows whichever locale is currently showing, falling back
   // to the house-style default on locale-neutral pages.
@@ -249,9 +276,10 @@
       }}
       links={projectLinks}
       themesUrl="/assets/themes/"
-      themes={browser ? DEFAULT_THEMES : []}
+      themes={browser ? THEMES : []}
       themeProps={{
         themeLabels: THEME_LABELS,
+        sortThemes: false,
         defaultValue: 'light',
         detectFromSystem: true,
         storageKey: 'health-economics-guide-theme'
